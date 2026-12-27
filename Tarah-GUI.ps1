@@ -44,7 +44,6 @@ try {
     $form.Font = New-Object System.Drawing.Font("Tahoma", 9)
     $form.RightToLeft = [System.Windows.Forms.RightToLeft]::Yes
 
-    # ---------- top panel ----------
     $top = New-Object System.Windows.Forms.Panel
     $top.Dock = "Top"
     $top.Height = 150
@@ -111,7 +110,6 @@ try {
         $script:lblCount.Location = New-Object System.Drawing.Point(30, 112)
     })
 
-    # ---------- flow panel ----------
     $flow = New-Object System.Windows.Forms.FlowLayoutPanel
     $flow.Dock = "Fill"
     $flow.AutoScroll = $true
@@ -120,7 +118,6 @@ try {
     $flow.BackColor = $Bg
     $script:flow = $flow
 
-    # ---------- footer ----------
     $footer = New-Object System.Windows.Forms.Panel
     $footer.Dock = "Bottom"
     $footer.Height = 38
@@ -134,7 +131,6 @@ try {
     $script:lblStatus.ForeColor = $TextMain
     $footer.Controls.Add($script:lblStatus)
 
-    # ---------- handlers ----------
     $InstallHandler = {
         param($sender, $e)
         $id = [int]$sender.Tag
@@ -156,7 +152,6 @@ try {
         try { Start-Process $url } catch { }
     }
 
-    # ---------- build cards ----------
     $CardW = 268
     $CardH = 244
 
@@ -255,4 +250,5 @@ try {
     try {
         [System.Windows.Forms.MessageBox]::Show(("Error in program:`n" + $_.Exception.Message), "Tarah va Barnameh Nevis") | Out-Null
     } catch { }
+    exit 1
 }

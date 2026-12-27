@@ -1,3 +1,5 @@
+$ErrorActionPreference = "Stop"
+
 Add-Type -AssemblyName System.Windows.Forms
 Add-Type -AssemblyName System.Drawing
 
@@ -5,8 +7,6 @@ try {
     [System.Windows.Forms.Application]::EnableVisualStyles()
     [System.Windows.Forms.Application]::SetCompatibleTextRenderingDefault($false)
 } catch { }
-
-$ErrorActionPreference = "Stop"
 
 try {
     $Here = $PSScriptRoot
@@ -44,6 +44,7 @@ try {
     $form.Font = New-Object System.Drawing.Font("Tahoma", 9)
     $form.RightToLeft = [System.Windows.Forms.RightToLeft]::Yes
 
+    # ---------- top panel ----------
     $top = New-Object System.Windows.Forms.Panel
     $top.Dock = "Top"
     $top.Height = 150
@@ -58,7 +59,7 @@ try {
     $script:lblTitle.Anchor = ([System.Windows.Forms.AnchorStyles]::Top -bor [System.Windows.Forms.AnchorStyles]::Right)
 
     $script:lblSub = New-Object System.Windows.Forms.Label
-    $script:lblSub.Text = ("{0}  |  تماس: {1}  |  30 برنامه پرستاره گیتهاب" -f $script:Credit, $script:Phone)
+    $script:lblSub.Text = ("{0}  |  تماس: {1}  |  {2} برنامه پرستاره گیتهاب" -f $script:Credit, $script:Phone, $script:Apps.Count)
     $script:lblSub.Font = New-Object System.Drawing.Font("Tahoma", 10)
     $script:lblSub.ForeColor = $TextDim
     $script:lblSub.AutoSize = $true
@@ -89,7 +90,7 @@ try {
     })
 
     $script:lblCount = New-Object System.Windows.Forms.Label
-    $script:lblCount.Text = ("30 {0}" -f $Data.strings.count)
+    $script:lblCount.Text = ("{0} {1}" -f $script:Apps.Count, $Data.strings.count)
     $script:lblCount.AutoSize = $true
     $script:lblCount.Font = New-Object System.Drawing.Font("Tahoma", 10, [System.Drawing.FontStyle]::Bold)
     $script:lblCount.ForeColor = $Accent
@@ -110,13 +111,16 @@ try {
         $script:lblCount.Location = New-Object System.Drawing.Point(30, 112)
     })
 
+    # ---------- flow panel ----------
     $flow = New-Object System.Windows.Forms.FlowLayoutPanel
     $flow.Dock = "Fill"
     $flow.AutoScroll = $true
     $flow.WrapContents = $true
     $flow.Padding = New-Object System.Windows.Forms.Padding(16)
     $flow.BackColor = $Bg
+    $script:flow = $flow
 
+    # ---------- footer ----------
     $footer = New-Object System.Windows.Forms.Panel
     $footer.Dock = "Bottom"
     $footer.Height = 38
@@ -130,6 +134,7 @@ try {
     $script:lblStatus.ForeColor = $TextMain
     $footer.Controls.Add($script:lblStatus)
 
+    # ---------- handlers ----------
     $InstallHandler = {
         param($sender, $e)
         $id = [int]$sender.Tag
@@ -151,6 +156,7 @@ try {
         try { Start-Process $url } catch { }
     }
 
+    # ---------- build cards ----------
     $CardW = 268
     $CardH = 244
 

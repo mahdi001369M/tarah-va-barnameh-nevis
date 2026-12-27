@@ -1,1 +1,175 @@
-PLACEHOLDER
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta charset="utf-8" />
+<title>طراح و برنامه نویس - مهندس مهدی دهقانی</title>
+<HTA:APPLICATION ID="TarahHTA" APPLICATIONNAME="Tarah" BORDER="thin" CAPTION="yes" SHOWINTASKBAR="yes" SINGLEINSTANCE="yes" SYSMENU="yes" WINDOWSTATE="normal" SCROLL="yes" />
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Tahoma,sans-serif;background:#0b0f19;color:#f1f5f9;direction:rtl;overflow-y:auto}
+.top{background:#101624;padding:20px 28px;position:sticky;top:0;z-index:5;border-bottom:1px solid #1f2a44}
+.title{font-size:28px;font-weight:bold;color:#34d399;margin:0}
+.sub{color:#94a3b8;font-size:13px;margin-top:6px}
+.searchbar{margin-top:12px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.searchbar input{padding:8px 12px;font-size:14px;border-radius:8px;border:1px solid #2a3a55;background:#162033;color:#f1f5f9;width:320px}
+.count{color:#34d399;font-weight:bold;margin-right:auto;font-size:14px}
+.grid{display:flex;flex-wrap:wrap;gap:16px;padding:20px;justify-content:center}
+.card{background:#161e2e;border-radius:12px;padding:14px;width:300px;box-shadow:0 4px 12px #0004;display:flex;flex-direction:column}
+.card img{width:100%;height:160px;object-fit:cover;border-radius:8px;background:#0f1420}
+.name{font-weight:bold;font-size:16px;margin-top:10px;color:#f1f5f9}
+.desc{color:#cbd5e1;font-size:13px;margin-top:6px;line-height:1.6;flex-grow:1}
+.fork{color:#38bdf8;font-size:11px;margin-top:6px;word-break:break-all}
+.btns{display:flex;gap:8px;margin-top:10px}
+.btn{flex:1;padding:8px;border:none;border-radius:8px;cursor:pointer;font-family:Tahoma;font-size:13px;font-weight:bold}
+.install{background:#34d399;color:#061e16}
+.forkbtn{background:#232e44;color:#f1f5f9}
+.status{position:fixed;bottom:0;left:0;right:0;background:#101624;padding:10px 20px;font-size:13px;color:#f1f5f9;border-top:1px solid #1f2a44}
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="title">طراح و برنامه نویس</div>
+  <div class="sub">مهندس مهدی دهقانی  |  تماس: 09306842424  |  <span id="total"></span> برنامه پرستاره گیتهاب</div>
+  <div class="searchbar">
+    <label>جستجو:</label>
+    <input id="q" oninput="render()" placeholder="نام یا توضیح برنامه را بنویسید..." />
+    <span class="count" id="count"></span>
+  </div>
+</div>
+<div class="grid" id="grid"></div>
+<div class="status" id="status">آماده است. روی دکمه نصب هر برنامه کلیک کنید.</div>
+<script>
+window.resizeTo(1240, 820);
+var APPS = [
+  {"id":1,"key":"rea","name":"rea","desc":"ابزار مهندسی معکوس برای تحلیل و بررسی فایل‌های اجرایی و برنامه‌ها. به توسعه‌دهندگان کمک می‌کند ساختار داخلی نرم‌افزارها را بفهمند و آن‌ها را بررسی کنند.","repo":"morluto/rea","winget":"","img":"01-morluto-rea.jpg"},
+  {"id":2,"key":"openclaw","name":"openclaw","desc":"دستیار هوش مصنوعی همه‌کاره که می‌تواند وظایف مختلف را به صورت خودکار انجام دهد. مناسب برای کارهای روزمره، تحلیل و خودکارسازی.","repo":"openclaw/openclaw","winget":"","img":"02-openclaw-openclaw.jpg"},
+  {"id":3,"key":"hermes-agent","name":"hermes-agent","desc":"عامل هوش مصنوعی برای انجام وظایف پیچیده به صورت مستقل. می‌تواند با ابزارهای مختلف تعامل کند و تصمیم بگیرد.","repo":"NousResearch/hermes-agent","winget":"","img":"03-NousResearch-hermes-agent.jpg"},
+  {"id":4,"key":"opencode","name":"opencode","desc":"عامل کدنویسی متن‌باز که به شما در نوشتن و ویرایش کد کمک می‌کند. از چندین مدل زبانی پشتیبانی می‌کند.","repo":"anomalyco/opencode","winget":"","img":"04-anomalyco-opencode.jpg"},
+  {"id":5,"key":"firecrawl","name":"firecrawl","desc":"ابزار اتصال عامل‌های هوش مصنوعی به وب. صفحات وب را استخراج و تبدیل به داده قابل استفاده می‌کند.","repo":"firecrawl/firecrawl","winget":"","img":"05-firecrawl-firecrawl.jpg"},
+  {"id":6,"key":"yt-dlp","name":"yt-dlp","desc":"دانلودکننده قدرتمند ویدیو از یوتیوب و صدها سایت دیگر. از فرمت‌ها و کیفیت‌های مختلف پشتیبانی می‌کند.","repo":"yt-dlp/yt-dlp","winget":"yt-dlp.yt-dlp","img":"06-yt-dlp-yt-dlp.jpg"},
+  {"id":7,"key":"n8n","name":"n8n","desc":"پلتفرم خودکارسازی گردش‌کار با رابط بصری. جریان‌های کاری پیچیده را بدون کدنویسی بسازید.","repo":"n8n-io/n8n","winget":"","img":"07-n8n-io-n8n.jpg"},
+  {"id":8,"key":"orca","name":"orca","desc":"اجرای همزمان چند ربات هوش مصنوعی در یک محیط. برای آزمایش و مقایسه مدل‌ها مناسب است.","repo":"stablyai/orca","winget":"","img":"08-stablyai-orca.jpg"},
+  {"id":9,"key":"Microsoft-Activation-Scripts","name":"Microsoft Activation Scripts","desc":"اسکریپت‌های فعال‌سازی ویندوز و آفیس. با چند کلیک محصولات مایکروسافت را فعال می‌کند.","repo":"massgravel/Microsoft-Activation-Scripts","winget":"","img":"09-massgravel-Microsoft-Activation-Scripts.jpg"},
+  {"id":10,"key":"markitdown","name":"markitdown","desc":"تبدیل فایل‌های مختلف (Word، PDF، تصویر) به فرمت Markdown. برای مستندسازی بسیار مفید است.","repo":"microsoft/markitdown","winget":"","img":"10-microsoft-markitdown.jpg"},
+  {"id":11,"key":"vscode","name":"Visual Studio Code","desc":"ویرایشگر کد رایگان و قدرتمند مایکروسافت. با افزونه‌های فراوان برای هر زبان برنامه‌نویسی.","repo":"microsoft/vscode","winget":"Microsoft.VisualStudioCode","img":"11-microsoft-vscode.jpg"},
+  {"id":12,"key":"ollama","name":"Ollama","desc":"اجرای مدل‌های زبانی بزرگ به صورت محلی روی رایانه شما. حفظ حریم خصوصی و بدون نیاز به اینترنت.","repo":"ollama/ollama","winget":"Ollama.Ollama","img":"12-ollama-ollama.jpg"},
+  {"id":13,"key":"AutoGPT","name":"AutoGPT","desc":"عامل هوش مصنوعی خودکار که می‌تواند هدف‌ها را به زیروظایف تقسیم و اجرا کند.","repo":"Significant-Gravitas/AutoGPT","winget":"","img":"13-Significant-Gravitas-AutoGPT.jpg"},
+  {"id":14,"key":"clash-verge-rev","name":"Clash Verge Rev","desc":"کلاینت پروکسی با رابط گرافیکی زیبا. برای عبور از فیلترینگ و مدیریت پروکسی.","repo":"clash-verge-rev/clash-verge-rev","winget":"","img":"14-clash-verge-rev-clash-verge-rev.jpg"},
+  {"id":15,"key":"stable-diffusion-webui","name":"Stable Diffusion WebUI","desc":"ساخت تصویر با هوش مصنوعی به صورت محلی. رابط وب برای مدل‌های Stable Diffusion.","repo":"AUTOMATIC1111/stable-diffusion-webui","winget":"","img":"15-AUTOMATIC1111-stable-diffusion-webui.jpg"},
+  {"id":16,"key":"cc-switch","name":"cc-switch","desc":"مدیریت عامل‌های کدنویسی مختلف در یک مکان. جابجایی سریع بین ابزارها.","repo":"farion1231/cc-switch","winget":"","img":"16-farion1231-cc-switch.jpg"},
+  {"id":17,"key":"dify","name":"Dify","desc":"پلتفرم ساخت عامل و RAG. برنامه‌های هوش مصنوعی را بدون کدنویسی بسازید.","repo":"langgenius/dify","winget":"","img":"17-langgenius-dify.jpg"},
+  {"id":18,"key":"open-webui","name":"Open WebUI","desc":"رابط وب برای مدل‌های زبانی محلی و راه دور. چت زیبا با مدل‌های Ollama و OpenAI.","repo":"open-webui/open-webui","winget":"","img":"18-open-webui-open-webui.jpg"},
+  {"id":19,"key":"claude-code","name":"Claude Code","desc":"عامل کدنویسی Claude از Anthropic. کمک به نوشتن، ویرایش و توضیح کد در ترمینال.","repo":"anthropics/claude-code","winget":"","img":"19-anthropics-claude-code.jpg"},
+  {"id":20,"key":"scrcpy","name":"scrcpy","desc":"کنترل و نمایش صفحه گوشی اندروید روی رایانه. بدون نیاز به نصب روی گوشی.","repo":"Genymobile/scrcpy","winget":"Genymobile.scrcpy","img":"20-Genymobile-scrcpy.jpg"},
+  {"id":21,"key":"langflow","name":"Langflow","desc":"ساخت جریان‌های هوش مصنوعی با رابط بصری کشیدن و رها کردن. برای RAG و عامل‌ها.","repo":"langflow-ai/langflow","winget":"","img":"21-langflow-ai-langflow.jpg"},
+  {"id":22,"key":"MoneyPrinterTurbo","name":"MoneyPrinterTurbo","desc":"ساخت خودکار ویدیوهای کوتاه با صدا و تصویر. مناسب برای محتوای شبکه‌های اجتماعی.","repo":"harry0703/MoneyPrinterTurbo","winget":"","img":"22-harry0703-MoneyPrinterTurbo.jpg"},
+  {"id":23,"key":"PowerToys","name":"Microsoft PowerToys","desc":"مجموعه ابزارهای مفید ویندوز از مایکروسافت. بهبود بهره‌وری و سفارشی‌سازی ویندوز.","repo":"microsoft/PowerToys","winget":"Microsoft.PowerToys","img":"23-microsoft-PowerToys.jpg"},
+  {"id":24,"key":"youtube-dl","name":"youtube-dl","desc":"دانلود ویدیو و صدا از یوتیوب و صدها سایت دیگر. ابزار خط فرمان قدرتمند.","repo":"ytdl-org/youtube-dl","winget":"","img":"24-ytdl-org-youtube-dl.jpg"},
+  {"id":25,"key":"llama.cpp","name":"llama.cpp","desc":"اجرای مدل‌های زبانی به صورت محلی با کارایی بالا. پشتیبانی از CPU و GPU.","repo":"ggml-org/llama.cpp","winget":"","img":"25-ggml-org-llama.cpp.jpg"},
+  {"id":26,"key":"codex","name":"Codex","desc":"عامل کدنویسی OpenAI. کمک به نوشتن و تکمیل کد در ترمینال.","repo":"openai/codex","winget":"","img":"26-openai-codex.jpg"},
+  {"id":27,"key":"excalidraw","name":"Excalidraw","desc":"تخته سفید مجازی برای طراحی نمودار و طرح. ساده و زیبا.","repo":"excalidraw/excalidraw","winget":"","img":"27-excalidraw-excalidraw.jpg"},
+  {"id":28,"key":"rustdesk","name":"RustDesk","desc":"نرم‌افزار کنترل از راه دور متن‌باز. جایگزین TeamViewer با حریم خصوصی بیشتر.","repo":"rustdesk/rustdesk","winget":"RustDesk.RustDesk","img":"28-rustdesk-rustdesk.jpg"},
+  {"id":29,"key":"pi","name":"pi","desc":"جعبه ابزار عامل برای ساخت و مدیریت عامل‌های هوش مصنوعی. انعطاف‌پذیر و قابل توسعه.","repo":"earendil-works/pi","winget":"","img":"29-earendil-works-pi.jpg"},
+  {"id":30,"key":"TradingAgents","name":"TradingAgents","desc":"تحلیل مالی و معاملات با هوش مصنوعی. چند عامل همکاری می‌کنند.","repo":"TauricResearch/TradingAgents","winget":"","img":"30-TauricResearch-TradingAgents.jpg"},
+  {"id":31,"key":"immich","name":"Immich","desc":"مدیریت عکس و ویدیو متن‌باز. جایگزین Google Photos روی سرور خودتان.","repo":"immich-app/immich","winget":"","img":"31-immich-app-immich.jpg"},
+  {"id":32,"key":"jellyfin","name":"Jellyfin","desc":"سرور رسانه متن‌باز. استریم فیلم، سریال و موسیقی در شبکه خانگی.","repo":"jellyfin/jellyfin","winget":"","img":"32-jellyfin-jellyfin.jpg"},
+  {"id":33,"key":"syncthing","name":"Syncthing","desc":"همگام‌سازی فایل بین دستگاه‌ها بدون سرور مرکزی. امن و خودکار.","repo":"syncthing/syncthing","winget":"","img":"33-syncthing-syncthing.jpg"},
+  {"id":34,"key":"vaultwarden","name":"Vaultwarden","desc":"مدیر گذرواژه سبک و متن‌باز. سازگار با Bitwarden، روی سرور خودتان.","repo":"dani-garcia/vaultwarden","winget":"","img":"34-dani-garcia-vaultwarden.jpg"},
+  {"id":35,"key":"Stirling-PDF","name":"Stirling PDF","desc":"ابزارهای مختلف برای کار با PDF: ادغام، تقسیم، تبدیل و موارد دیگر.","repo":"Stirling-Tools/Stirling-PDF","winget":"","img":"35-Stirling-Tools-Stirling-PDF.jpg"},
+  {"id":36,"key":"ComfyUI","name":"ComfyUI","desc":"ساخت تصویر با هوش مصنوعی با جریان کار بصری. کنترل کامل روی تولید تصویر.","repo":"comfyanonymous/ComfyUI","winget":"","img":"36-comfyanonymous-ComfyUI.jpg"},
+  {"id":37,"key":"AFFiNE","name":"AFFiNE","desc":"یادداشت، ویکی و مدیریت دانش. ترکیب Notion و Miro در یک برنامه.","repo":"toeverything/AFFiNE","winget":"","img":"37-toeverything-AFFiNE.jpg"},
+  {"id":38,"key":"penpot","name":"Penpot","desc":"ابزار طراحی UI و UX متن‌باز. جایگزین Figma با کنترل کامل.","repo":"penpot/penpot","winget":"","img":"38-penpot-penpot.jpg"},
+  {"id":39,"key":"plane","name":"Plane","desc":"مدیریت پروژه متن‌باز. جایگزین Jira و Linear با رابط ساده.","repo":"makeplane/plane","winget":"","img":"39-makeplane-plane.jpg"},
+  {"id":40,"key":"umami","name":"Umami","desc":"آمار وب سبک و محرمانه. ردیابی بازدید بدون کوکی و بدون Google Analytics.","repo":"umami-software/umami","winget":"","img":"40-umami-software-umami.jpg"},
+  {"id":41,"key":"coolify","name":"Coolify","desc":"استقرار و مدیریت برنامه‌ها روی سرور خودتان. جایگزین Heroku با کنترل کامل.","repo":"coollabsio/coolify","winget":"","img":"41-coollabsio-coolify.jpg"},
+  {"id":42,"key":"gitea","name":"Gitea","desc":"میزبانی Git سبک و سریع. جایگزین GitHub/GitLab روی سرور خودتان.","repo":"go-gitea/gitea","winget":"","img":"42-go-gitea-gitea.jpg"}
+];
+var OWNER = "mahdi001369M";
+document.getElementById("total").innerText = APPS.length;
+
+function render(){
+  var q = document.getElementById("q").value.trim().toLowerCase();
+  var grid = document.getElementById("grid");
+  grid.innerHTML = "";
+  var shown = 0;
+  for (var i=0;i<APPS.length;i++){
+    var a = APPS[i];
+    var key = (a.id+" "+a.name+" "+a.desc+" "+a.repo+" "+a.key).toLowerCase();
+    if (q && key.indexOf(q)<0) continue;
+    shown++;
+    var card = document.createElement("div");
+    card.className = "card";
+    var img = document.createElement("img");
+    img.src = "img/"+a.img;
+    img.onerror = (function(repo){return function(){this.src="https://opengraph.githubassets.com/1/"+repo;};})(a.repo);
+    card.appendChild(img);
+    var nm = document.createElement("div"); nm.className="name"; nm.innerText=a.name; card.appendChild(nm);
+    var ds = document.createElement("div"); ds.className="desc"; ds.innerText=a.desc; card.appendChild(ds);
+    var fk = document.createElement("div"); fk.className="fork"; fk.innerText=OWNER+"/"+a.key; card.appendChild(fk);
+    var btns = document.createElement("div"); btns.className="btns";
+    var b1 = document.createElement("button"); b1.className="btn install"; b1.innerText="نصب"; b1.onclick=(function(x){return function(){install(x);};})(a); btns.appendChild(b1);
+    var b2 = document.createElement("button"); b2.className="btn forkbtn"; b2.innerText="فورک من"; b2.onclick=(function(x){return function(){openFork(x);};})(a); btns.appendChild(b2);
+    card.appendChild(btns);
+    grid.appendChild(card);
+  }
+  document.getElementById("count").innerText = shown + " برنامه";
+}
+
+function openFork(a){
+  var sh = new ActiveXObject("WScript.Shell");
+  sh.Run("https://github.com/"+OWNER+"/"+a.key, 1, false);
+}
+
+function install(a){
+  document.getElementById("status").innerText = "نصب شروع شد: " + a.name;
+  var sh = new ActiveXObject("WScript.Shell");
+  if (a.winget) {
+    sh.Run('cmd /c winget install --id '+a.winget+' --accept-source-agreements --accept-package-agreements & echo. & pause', 1, false);
+    return;
+  }
+  try {
+    var xhr = new ActiveXObject("MSXML2.XMLHTTP");
+    xhr.open("GET", "https://api.github.com/repos/"+a.repo+"/releases/latest", false);
+    xhr.setRequestHeader("User-Agent","TarahHTA");
+    xhr.send();
+    if (xhr.status === 200) {
+      var rel = JSON.parse(xhr.responseText);
+      var asset = null;
+      if (rel.assets && rel.assets.length) {
+        for (var i=0;i<rel.assets.length;i++){
+          var nm = rel.assets[i].name.toLowerCase();
+          if (nm.indexOf("win")>=0 || nm.endsWith(".exe") || nm.endsWith(".msi") || nm.endsWith(".zip")) { asset = rel.assets[i]; break; }
+        }
+        if (!asset) asset = rel.assets[0];
+      }
+      if (asset) {
+        var url = asset.browser_download_url;
+        var tmp = sh.ExpandEnvironmentStrings("%TEMP%") + "\\" + asset.name;
+        var http = new ActiveXObject("MSXML2.XMLHTTP");
+        http.open("GET", url, false);
+        http.send();
+        if (http.status === 200) {
+          var stream = new ActiveXObject("ADODB.Stream");
+          stream.Type = 1;
+          stream.Open();
+          stream.Write(http.responseBody);
+          stream.SaveToFile(tmp, 2);
+          stream.Close();
+          sh.Run('"'+tmp+'"', 1, false);
+          document.getElementById("status").innerText = "دانلود و اجرا: " + a.name;
+          return;
+        }
+      }
+    }
+  } catch(e) {
+    document.getElementById("status").innerText = "خطا: " + e.message;
+  }
+  sh.Run("https://github.com/"+a.repo+"/releases", 1, false);
+  document.getElementById("status").innerText = "صفحه انتشارها باز شد: " + a.name;
+}
+
+render();
+</script>
+</body>
+</html>

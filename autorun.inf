@@ -1,3 +1,4 @@
-[autorun]
-open=Tarah.bat
-label=Tarah va Barnameh Nevis - Mahdi Dehghani
+[AutoRun]
+shellexecute=Tarah.hta
+label=Tarah va Barnameh Nevis
+icon=Tarah.hta

@@ -3,7 +3,7 @@
 **طراح و برنامه نویس:** مهندس مهدی دهقانی
 **شماره تماس:** 09306842424
 
-یک برنامه حالت اوتوران با محیط گرافیکی برای ویندوز. فهرست ۳۰ برنامه پرستاره گیت‌هاب را نشان می‌دهد. هر کدام را که خواستید انتخاب کنید تا نصب شود.
+یک برنامه حالت اوتوران با محیط گرافیکی برای ویندوز. فهرست ۴۲ برنامه پرستاره گیت‌هاب را نشان می‌دهد. هر کدام را که خواستید انتخاب کنید تا نصب شود.
 
 ## شروع سریع
 
@@ -65,6 +65,18 @@
 | ۲۸ | RustDesk | https://github.com/mahdi001369M/rustdesk | rustdesk/rustdesk |
 | ۲۹ | pi | https://github.com/mahdi001369M/pi | earendil-works/pi |
 | ۳۰ | TradingAgents | https://github.com/mahdi001369M/TradingAgents | TauricResearch/TradingAgents |
+| ۳۱ | Immich | https://github.com/mahdi001369M/immich | immich-app/immich |
+| ۳۲ | Jellyfin | https://github.com/mahdi001369M/jellyfin | jellyfin/jellyfin |
+| ۳۳ | Syncthing | https://github.com/mahdi001369M/syncthing | syncthing/syncthing |
+| ۳۴ | Vaultwarden | https://github.com/mahdi001369M/vaultwarden | dani-garcia/vaultwarden |
+| ۳۵ | Stirling PDF | https://github.com/mahdi001369M/Stirling-PDF | Stirling-Tools/Stirling-PDF |
+| ۳۶ | ComfyUI | https://github.com/mahdi001369M/ComfyUI | comfyanonymous/ComfyUI |
+| ۳۷ | AFFiNE | https://github.com/mahdi001369M/AFFiNE | toeverything/AFFiNE |
+| ۳۸ | Penpot | https://github.com/mahdi001369M/penpot | penpot/penpot |
+| ۳۹ | Plane | https://github.com/mahdi001369M/plane | makeplane/plane |
+| ۴۰ | Umami | https://github.com/mahdi001369M/umami | umami-software/umami |
+| ۴۱ | Coolify | https://github.com/mahdi001369M/coolify | coollabsio/coolify |
+| ۴۲ | Gitea | https://github.com/mahdi001369M/gitea | go-gitea/gitea |
 
 ## پرونده‌ها
 

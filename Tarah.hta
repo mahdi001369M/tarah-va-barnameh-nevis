@@ -14,29 +14,35 @@ body{margin:0;font-family:Tahoma,sans-serif;background:#0b0f19;color:#f1f5f9;dir
 .searchbar{margin-top:12px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .searchbar input{padding:8px 12px;font-size:14px;border-radius:8px;border:1px solid #2a3a55;background:#162033;color:#f1f5f9;width:320px}
 .count{color:#34d399;font-weight:bold;margin-right:auto;font-size:14px}
+.updbtn{padding:8px 14px;border:none;border-radius:8px;cursor:pointer;font-family:Tahoma;font-size:13px;font-weight:bold;background:#38bdf8;color:#04141f}
+.updated{color:#94a3b8;font-size:12px}
 .grid{display:flex;flex-wrap:wrap;gap:16px;padding:20px;justify-content:center}
 .card{background:#161e2e;border-radius:12px;padding:14px;width:300px;box-shadow:0 4px 12px #0004;display:flex;flex-direction:column}
 .card img{width:100%;height:160px;object-fit:cover;border-radius:8px;background:#0f1420}
 .name{font-weight:bold;font-size:16px;margin-top:10px;color:#f1f5f9}
 .desc{color:#cbd5e1;font-size:13px;margin-top:6px;line-height:1.6;flex-grow:1}
+.fork{color:#38bdf8;font-size:11px;margin-top:6px;word-break:break-all}
 .btns{display:flex;gap:8px;margin-top:10px}
 .btn{flex:1;padding:8px;border:none;border-radius:8px;cursor:pointer;font-family:Tahoma;font-size:13px;font-weight:bold}
 .install{background:#34d399;color:#061e16}
+.forkbtn{background:#232e44;color:#f1f5f9}
 .status{position:fixed;bottom:0;left:0;right:0;background:#101624;padding:10px 20px;font-size:13px;color:#f1f5f9;border-top:1px solid #1f2a44}
 </style>
 </head>
 <body>
 <div class="top">
   <div class="title">طراح و برنامه نویس</div>
-  <div class="sub">مهندس مهدی دهقانی  |  تماس: 09306842424  |  <span id="total"></span> برنامه پرستاره گیتهاب</div>
+  <div class="sub">مهندس مهدی دهقانی  |  تماس: 09306842424  |  <span id="total"></span> برنامه پرستاره گیت‌هاب</div>
   <div class="searchbar">
     <label>جستجو:</label>
     <input id="q" oninput="render()" placeholder="نام یا توضیح برنامه را بنویسید..." />
+    <button class="updbtn" onclick="updateNow()">به‌روزرسانی آنلاین</button>
     <span class="count" id="count"></span>
+    <span class="updated" id="updated"></span>
   </div>
 </div>
 <div class="grid" id="grid"></div>
-<div class="status" id="status">در حال بارگذاری فهرست آنلاین...</div>
+<div class="status" id="status">آماده است. روی دکمه نصب هر برنامه کلیک کنید.</div>
 <script>
 window.resizeTo(1240, 820);
 var APPS = [];
@@ -90,6 +96,29 @@ function render(){
   document.getElementById("count").innerText = shown + " برنامه";
 }
 
+function updateNow(){
+  document.getElementById("status").innerText = "در حال دریافت فهرست تازه از اینترنت...";
+  var ok = loadOnline();
+  if (ok) {
+    document.getElementById("total").innerText = APPS.length;
+    document.getElementById("updated").innerText = "آخرین به‌روزرسانی: " + new Date().toLocaleTimeString();
+    document.getElementById("status").innerText = "فهرست آنلاین به‌روز شد. " + APPS.length + " برنامه.";
+    render();
+  } else {
+    document.getElementById("status").innerText = "اتصال به اینترنت برقرار نشد. فهرست قبلی نمایش داده می‌شود.";
+  }
+}
+
+var lastDay = new Date().getDate();
+function checkDaily(){
+  var now = new Date();
+  if (now.getDate() !== lastDay) {
+    lastDay = now.getDate();
+    updateNow();
+  }
+}
+setInterval(checkDaily, 3600000);
+
 function install(a){
   document.getElementById("status").innerText = "نصب شروع شد: " + a.name;
   var sh = new ActiveXObject("WScript.Shell");
@@ -108,7 +137,7 @@ function install(a){
       if (rel.assets && rel.assets.length) {
         for (var i=0;i<rel.assets.length;i++){
           var nm = rel.assets[i].name.toLowerCase();
-          if (nm.indexOf("win")>=0 || nm.endsWith(".exe") || nm.endsWith(".msi") || nm.endsWith(".zip")) { asset = rel.assets[i]; break; }
+          if (nm.indexOf("win")>=0 || nm.slice(-4)===".exe" || nm.slice(-4)===".msi" || nm.slice(-4)===".zip") { asset = rel.assets[i]; break; }
         }
         if (!asset) asset = rel.assets[0];
       }
@@ -140,7 +169,8 @@ function install(a){
 
 var online = loadOnline();
 document.getElementById("total").innerText = APPS.length;
-document.getElementById("status").innerText = online ? "فهرست آنلاین بارگذاری شد. روی دکمه نصب هر برنامه کلیک کنید." : "اتصال اینترنت برقرار نشد. فهرست آنلاین را دوباره باز کنید.";
+document.getElementById("updated").innerText = online ? ("آخرین به‌روزرسانی: " + new Date().toLocaleTimeString()) : "";
+document.getElementById("status").innerText = online ? "فهرست آنلاین بارگذاری شد. روی دکمه نصب هر برنامه کلیک کنید." : "آفلاین: از فهرست داخلی استفاده شد. روی دکمه نصب هر برنامه کلیک کنید.";
 render();
 </script>
 </body>

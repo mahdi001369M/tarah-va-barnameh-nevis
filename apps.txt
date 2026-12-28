@@ -1,0 +1,66 @@
+rea	morluto/rea		01-morluto-rea.jpg	ابزار مهندسی معکوس برای تحلیل و بررسی فایل‌های اجرایی و برنامه‌ها. به توسعه‌دهندگان کمک می‌کند ساختار داخلی نرم‌افزارها را بفهمند و آن‌ها را بررسی کنند.
+openclaw	openclaw/openclaw		02-openclaw-openclaw.jpg	دستیار هوش مصنوعی همه‌کاره که می‌تواند وظایف مختلف را به صورت خودکار انجام دهد. مناسب برای کارهای روزمره، تحلیل و خودکارسازی.
+hermes-agent	NousResearch/hermes-agent		03-NousResearch-hermes-agent.jpg	عامل هوش مصنوعی برای انجام وظایف پیچیده به صورت مستقل. می‌تواند با ابزارهای مختلف تعامل کند و تصمیم بگیرد.
+opencode	anomalyco/opencode		04-anomalyco-opencode.jpg	عامل کدنویسی متن‌باز که به شما در نوشتن و ویرایش کد کمک می‌کند. از چندین مدل زبانی پشتیبانی می‌کند.
+firecrawl	firecrawl/firecrawl		05-firecrawl-firecrawl.jpg	ابزار اتصال عامل‌های هوش مصنوعی به وب. صفحات وب را استخراج و تبدیل به داده قابل استفاده می‌کند.
+yt-dlp	yt-dlp/yt-dlp	yt-dlp.yt-dlp	06-yt-dlp-yt-dlp.jpg	دانلودکننده قدرتمند ویدیو از یوتیوب و صدها سایت دیگر. از فرمت‌ها و کیفیت‌های مختلف پشتیبانی می‌کند.
+n8n	n8n-io/n8n		07-n8n-io-n8n.jpg	پلتفرم خودکارسازی گردش‌کار با رابط بصری. جریان‌های کاری پیچیده را بدون کدنویسی بسازید.
+orca	stablyai/orca		08-stablyai-orca.jpg	اجرای همزمان چند ربات هوش مصنوعی در یک محیط. برای آزمایش و مقایسه مدل‌ها مناسب است.
+Microsoft Activation Scripts	massgravel/Microsoft-Activation-Scripts		09-massgravel-Microsoft-Activation-Scripts.jpg	اسکریپت‌های فعال‌سازی ویندوز و آفیس. با چند کلیک محصولات مایکروسافت را فعال می‌کند.
+markitdown	microsoft/markitdown		10-microsoft-markitdown.jpg	تبدیل فایل‌های مختلف (Word، PDF، تصویر) به فرمت Markdown. برای مستندسازی بسیار مفید است.
+Visual Studio Code	microsoft/vscode	Microsoft.VisualStudioCode	11-microsoft-vscode.jpg	ویرایشگر کد رایگان و قدرتمند مایکروسافت. با افزونه‌های فراوان برای هر زبان برنامه‌نویسی.
+Ollama	ollama/ollama	Ollama.Ollama	12-ollama-ollama.jpg	اجرای مدل‌های زبانی بزرگ به صورت محلی روی رایانه شما. حفظ حریم خصوصی و بدون نیاز به اینترنت.
+AutoGPT	Significant-Gravitas/AutoGPT		13-Significant-Gravitas-AutoGPT.jpg	عامل هوش مصنوعی خودکار که می‌تواند هدف‌ها را به زیروظایف تقسیم و اجرا کند.
+Clash Verge Rev	clash-verge-rev/clash-verge-rev		14-clash-verge-rev-clash-verge-rev.jpg	کلاینت پروکسی با رابط گرافیکی زیبا. برای عبور از فیلترینگ و مدیریت پروکسی.
+Stable Diffusion WebUI	AUTOMATIC1111/stable-diffusion-webui		15-AUTOMATIC1111-stable-diffusion-webui.jpg	ساخت تصویر با هوش مصنوعی به صورت محلی. رابط وب برای مدل‌های Stable Diffusion.
+cc-switch	farion1231/cc-switch		16-farion1231-cc-switch.jpg	مدیریت عامل‌های کدنویسی مختلف در یک مکان. جابجایی سریع بین ابزارها.
+Dify	langgenius/dify		17-langgenius-dify.jpg	پلتفرم ساخت عامل و RAG. برنامه‌های هوش مصنوعی را بدون کدنویسی بسازید.
+Open WebUI	open-webui/open-webui		18-open-webui-open-webui.jpg	رابط وب برای مدل‌های زبانی محلی و راه دور. چت زیبا با مدل‌های Ollama و OpenAI.
+Claude Code	anthropics/claude-code		19-anthropics-claude-code.jpg	عامل کدنویسی Claude از Anthropic. کمک به نوشتن، ویرایش و توضیح کد در ترمینال.
+scrcpy	Genymobile/scrcpy	Genymobile.scrcpy	20-Genymobile-scrcpy.jpg	کنترل و نمایش صفحه گوشی اندروید روی رایانه. بدون نیاز به نصب روی گوشی.
+Langflow	langflow-ai/langflow		21-langflow-ai-langflow.jpg	ساخت جریان‌های هوش مصنوعی با رابط بصری کشیدن و رها کردن. برای RAG و عامل‌ها.
+MoneyPrinterTurbo	harry0703/MoneyPrinterTurbo		22-harry0703-MoneyPrinterTurbo.jpg	ساخت خودکار ویدیوهای کوتاه با صدا و تصویر. مناسب برای محتوای شبکه‌های اجتماعی.
+Microsoft PowerToys	microsoft/PowerToys	Microsoft.PowerToys	23-microsoft-PowerToys.jpg	مجموعه ابزارهای مفید ویندوز از مایکروسافت. بهبود بهره‌وری و سفارشی‌سازی ویندوز.
+youtube-dl	ytdl-org/youtube-dl		24-ytdl-org-youtube-dl.jpg	دانلود ویدیو و صدا از یوتیوب و صدها سایت دیگر. ابزار خط فرمان قدرتمند.
+llama.cpp	ggml-org/llama.cpp		25-ggml-org-llama.cpp.jpg	اجرای مدل‌های زبانی به صورت محلی با کارایی بالا. پشتیبانی از CPU و GPU.
+Codex	openai/codex		26-openai-codex.jpg	عامل کدنویسی OpenAI. کمک به نوشتن و تکمیل کد در ترمینال.
+Excalidraw	excalidraw/excalidraw		27-excalidraw-excalidraw.jpg	تخته سفید مجازی برای طراحی نمودار و طرح. ساده و زیبا.
+RustDesk	rustdesk/rustdesk	RustDesk.RustDesk	28-rustdesk-rustdesk.jpg	نرم‌افزار کنترل از راه دور متن‌باز. جایگزین TeamViewer با حریم خصوصی بیشتر.
+pi	earendil-works/pi		29-earendil-works-pi.jpg	جعبه ابزار عامل برای ساخت و مدیریت عامل‌های هوش مصنوعی. انعطاف‌پذیر و قابل توسعه.
+TradingAgents	TauricResearch/TradingAgents		30-TauricResearch-TradingAgents.jpg	تحلیل مالی و معاملات با هوش مصنوعی. چند عامل همکاری می‌کنند.
+Immich	immich-app/immich		31-immich-app-immich.jpg	مدیریت عکس و ویدیو متن‌باز. جایگزین Google Photos روی سرور خودتان.
+Jellyfin	jellyfin/jellyfin		32-jellyfin-jellyfin.jpg	سرور رسانه متن‌باز. استریم فیلم، سریال و موسیقی در شبکه خانگی.
+Syncthing	syncthing/syncthing		33-syncthing-syncthing.jpg	همگام‌سازی فایل بین دستگاه‌ها بدون سرور مرکزی. امن و خودکار.
+Vaultwarden	dani-garcia/vaultwarden		34-dani-garcia-vaultwarden.jpg	مدیر گذرواژه سبک و متن‌باز. سازگار با Bitwarden، روی سرور خودتان.
+Stirling PDF	Stirling-Tools/Stirling-PDF		35-Stirling-Tools-Stirling-PDF.jpg	ابزارهای مختلف برای کار با PDF: ادغام، تقسیم، تبدیل و موارد دیگر.
+ComfyUI	comfyanonymous/ComfyUI		36-comfyanonymous-ComfyUI.jpg	ساخت تصویر با هوش مصنوعی با جریان کار بصری. کنترل کامل روی تولید تصویر.
+AFFiNE	toeverything/AFFiNE		37-toeverything-AFFiNE.jpg	یادداشت، ویکی و مدیریت دانش. ترکیب Notion و Miro در یک برنامه.
+Penpot	penpot/penpot		38-penpot-penpot.jpg	ابزار طراحی UI و UX متن‌باز. جایگزین Figma با کنترل کامل.
+Plane	makeplane/plane		39-makeplane-plane.jpg	مدیریت پروژه متن‌باز. جایگزین Jira و Linear با رابط ساده.
+Umami	umami-software/umami		40-umami-software-umami.jpg	آمار وب سبک و محرمانه. ردیابی بازدید بدون کوکی و بدون Google Analytics.
+Coolify	coollabsio/coolify		41-coollabsio-coolify.jpg	استقرار و مدیریت برنامه‌ها روی سرور خودتان. جایگزین Heroku با کنترل کامل.
+Gitea	go-gitea/gitea		42-go-gitea-gitea.jpg	میزبانی Git سبک و سریع. جایگزین GitHub/GitLab روی سرور خودتان.
+VoiceStudio	debpalash/VoiceStudio			جایگزین محلی ElevenLabs برای ساخت و شبیه‌سازی صدا با هوش مصنوعی. کاملاً روی رایانه شما اجرا می‌شود.
+v2rayN	2dust/v2rayN			کلاینت گرافیکی پروکسی برای ویندوز، لینوکس و مک. از Xray، sing-box و دیگران پشتیبانی می‌کند.
+sherlock	sherlock-project/sherlock			ابزار خط فرمان برای پیدا کردن حساب‌های کاربری در شبکه‌های اجتماعی با نام کاربری.
+Hyperframes	heygen-com/hyperframes			ویرایشگر ویدیوی متن‌باز با هوش مصنوعی. ویدیو را ویرایش کنید و ویدیوی جدید بسازید.
+t3code	pingdotgg/t3code			کنترل Claude Code و Codex از هر رایانه یا گوشی. راه دور کد بنویسید.
+Open Design	nexu-io/open-design			فضای کاری طراحی مشترک با عامل هوش مصنوعی. طراحی و موشن بسازید.
+LocalSend	localsend/localsend			جایگزین متن‌باز AirDrop برای انتقال فایل بین دستگاه‌ها در شبکه محلی.
+Windows Terminal	microsoft/terminal			ترمینال مدرن ویندوز با زبانه‌ها و ظاهر زیبا. همراه کنسول قدیمی ویندوز.
+Ghidra	NationalSecurityAgency/ghidra			ابزار مهندسی معکوس و تحلیل فایل‌های اجرایی. برای امنیت و تحلیل بدافزار.
+Deep-Live-Cam	hacksider/Deep-Live-Cam			تعویض چهره در زمان واقعی و ساخت ویدیوی دیپ‌فیک با یک عکس.
+OpenCut	OpenCut-app/OpenCut			جایگزین متن‌باز CapCut برای ویرایش ویدیو.
+Zed	zed-industries/zed			ویرایشگر کد سریع و مدرن با پشتیبانی چندنفره.
+Uptime Kuma	louislam/uptime-kuma			ابزار پایش و مانیتورینگ سرورها و سرویس‌ها با رابط زیبا.
+OpenHands	OpenHands/OpenHands			عامل توسعه نرم‌افزار با هوش مصنوعی. کد بنویسید و اجرا کنید.
+Odysseus	odysseus-dev/odysseus			فضای کاری هوش مصنوعی خودمیزبان.
+WorldMonitor	koala73/worldmonitor			داشبورد اطلاعاتی جهانی در زمان واقعی با API و سرور MCP.
+Neovim	neovim/neovim			ویرایشگر متن قدرتمند و جابجاپذیر. توسعه‌یافته از Vim.
+Paperclip	paperclipai/paperclip			اپلیکیشن متن‌باز برای مدیریت عامل‌های هوش مصنوعی در کار.
+NextChat	ChatGPTNextWeb/NextChat			دستیار چت هوش مصنوعی با تنظیم صفر. با GPT و مدل‌های دیگر چت کنید.
+Home Assistant	home-assistant/core			خودکارسازی خانه متن‌باز با حفظ حریم خصوصی. دستگاه‌های خانه را کنترل کنید.
+Bitcoin Core	bitcoin/bitcoin			نرم‌افزار اصلی شبکه بیت‌کوین. کیف پول و نود کامل.
+OpenMontage	OpenMontageInc/OpenMontage			ساخت و ویرایش ویدیو با عامل‌های هوش مصنوعی.
+thefuck	nvbn/thefuck			ابزار خط فرمان که دستور اشتباه قبلی را اصلاح می‌کند.
+career-ops	career-ops-hq/career-ops			عامل جستجوی شغل با هوش مصنوعی.

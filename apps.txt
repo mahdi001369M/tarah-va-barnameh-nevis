@@ -64,3 +64,137 @@ Bitcoin Core	bitcoin/bitcoin			نرم‌افزار اصلی شبکه بیت‌ک
 OpenMontage	OpenMontageInc/OpenMontage			ساخت و ویرایش ویدیو با عامل‌های هوش مصنوعی.
 thefuck	nvbn/thefuck			ابزار خط فرمان که دستور اشتباه قبلی را اصلاح می‌کند.
 career-ops	career-ops-hq/career-ops			عامل جستجوی شغل با هوش مصنوعی.
+Gemini CLI	google-gemini/gemini-cli			عامل هوش مصنوعی گوگل در خط فرمان. با مدل Gemini کد بنویسید، جستجو کنید و کارها را خودکار انجام دهید.
+RAGFlow	infiniflow/ragflow			سامانه بازیابی و پاسخ‌گویی از اسناد. با هوش مصنوعی از فایل‌ها و پایگاه دانش خودتان پاسخ بگیرید.
+PaddleOCR	PaddlePaddle/PaddleOCR			ابزار تشخیص متن در تصویر و PDF. تصاویر و اسناد را به متن قابل جستجو تبدیل می‌کند.
+MinerU	opendatalab/MinerU			تبدیل PDF و فایل‌های آفیس به متن و ساختار تمیز. مناسب برای پردازش اسناد با هوش مصنوعی.
+LobeHub	lobehub/lobehub			فضای کاری عامل‌های هوش مصنوعی. چند دستیار هوشمند را در یک جا مدیریت و استفاده کنید.
+Flowise	FlowiseAI/Flowise			ساخت عامل هوش مصنوعی با رابط بصری. جریان‌های کاری را با کشیدن و رها کردن بسازید.
+Cherry Studio	CherryHQ/cherry-studio			فضای کاری هوش مصنوعی برای چت با چند مدل. پشتیبانی از مدل‌های مختلف و خودکارسازی.
+ChatGPT Desktop	lencx/ChatGPT			برنامه دسکتاپ ChatGPT برای ویندوز، مک و لینوکس. دسترسی سریع به چت هوش مصنوعی.
+Text Generation WebUI	oobabooga/textgen			برنامه اجرای مدل‌های زبانی محلی. رابط ساده برای چت و تولید متن با هوش مصنوعی.
+LocalAI	mudler/LocalAI			موتور هوش مصنوعی محلی. مدل‌های متنی، تصویری و صوتی را روی رایانه خودتان اجرا کنید.
+Jan	janhq/jan			جایگزین آفلاین ChatGPT. مدل‌های زبانی را کاملاً روی رایانه خودتان اجرا کنید.
+AnythingLLM	Mintplex-Labs/anything-llm			فضای کاری هوش مصنوعی محلی. با اسناد خودتان گفتگو کنید و اطلاعات خصوصی را نگه دارید.
+LibreChat	LibreChat-AI/LibreChat			پلتفرم چت هوش مصنوعی خودمیزبان. دسترسی یکپارچه به OpenAI، Claude، Gemini و مدل‌های دیگر.
+Chatbox	chatboxai/chatbox			کلاینت هوش مصنوعی برای دسکتاپ و موبایل. با مدل‌های مختلف چت کنید و پرامپت‌ها را ذخیره کنید.
+GPT4All	nomic-ai/gpt4all			اجرای مدل‌های زبانی روی هر دستگاهی. آفلاین کار می‌کند و حریم خصوصی را حفظ می‌کند.
+Open Interpreter	openinterpreter/openinterpreter			عامل کدنویسی که کد را روی رایانه شما اجرا می‌کند. کارهای مختلف را با زبان طبیعی انجام دهید.
+Aider	Aider-AI/aider			جفت‌برنامه‌نویس هوش مصنوعی در ترمینال. کد را ویرایش و تغییرات را در گیت ثبت می‌کند.
+whisper.cpp	ggml-org/whisper.cpp			تبدیل گفتار به متن با کارایی بالا روی CPU. بدون نیاز به اینترنت و گرافیک قوی.
+Real-Time-Voice-Cloning	CorentinJ/Real-Time-Voice-Cloning			شبیه‌سازی صدا در چند ثانیه. با نمونه کوتاه صدا، گفتار جدید بسازید.
+Coqui TTS	coqui-ai/TTS			ابزار متن به گفتار متن‌باز. با چند خط کد صدا و گوینده بسازید.
+GPT-SoVITS	bilibili/GPT-SoVITS			تبدیل متن به گفتار با نمونه صوتی کم. صدای گوینده را شبیه‌سازی و گفتار جدید تولید کنید.
+Voicebox	jamiepine/voicebox			استودیوی صوتی هوش مصنوعی متن‌باز. صدای گوینده را شبیه‌سازی کنید و گفتار بسازید.
+Handy	cjpais/Handy			برنامه تبدیل گفتار به نوشتار کاملاً آفلاین. با صحبت کردن، متن را در هر برنامه‌ای تایپ کنید.
+LlamaFactory	hiyouga/LlamaFactory			تنظیم و آموزش بیش از ۱۰۰ مدل زبانی. آموزش مدل‌ها را ساده و یکپارچه می‌کند.
+Docling	docling-project/docling			تبدیل اسناد PDF و Word به متن آماده برای هوش مصنوعی. ساختار اسناد را حفظ می‌کند.
+Marker	datalab-to/marker			تبدیل سریع PDF به متن و JSON. مناسب استخراج اطلاعات از کتاب‌ها و اسناد.
+DeepFaceLab FaceSwap	deepfakes/faceswap			ابزار ساخت ویدیوی تعویض چهره. چهره‌ها را روی ویدیو جابه‌جا کنید.
+Tabby	Eugeny/tabby			ترمینال مدرن برای ویندوز، مک و لینوکس. با زبانه‌ها، ظاهر زیبا و اتصال راه دور.
+Alacritty	alacritty/alacritty			ترمینال سریع با شتاب گرافیکی. برای همه سیستم‌عامل‌ها و بسیار سبک است.
+Ghostty	ghostty-org/ghostty			ترمینال سریع و پرامکانات با رابط بومی. ظاهر زیبا و پشتیبانی خوب از فونت.
+Nushell	nushell/nushell			پوسته خط فرمان جدید با خروجی ساختاریافته. مثل جدول با داده‌ها کار کنید.
+MarkText	marktext/marktext			ویرایشگر ساده و زیبای Markdown. برای نوشتن یادداشت و مستند.
+fzf	junegunn/fzf			جستجوی فازی در خط فرمان. فایل‌ها و تاریخچه را سریع پیدا کنید.
+Lazygit	jesseduffield/lazygit			رابط متنی ساده برای گیت. کامیت، شاخه و تغییرات را آسان مدیریت کنید.
+Lazydocker	jesseduffield/lazydocker			رابط متنی برای مدیریت داکر. کانتینرها و ایمیج‌ها را راحت کنترل کنید.
+bat	sharkdp/bat			جایگزین بهتر cat با رنگ و شماره خط. برای نمایش فایل‌ها در ترمینال.
+fd	sharkdp/fd			جایگزین ساده و سریع find. فایل‌ها را با چند حرف پیدا کنید.
+ripgrep	BurntSushi/ripgrep			جستجوی فوق‌سریع متن در فایل‌ها. بسیار سریع‌تر از grep معمولی.
+zoxide	ajeetdsouza/zoxide			جایگزین هوشمند cd. پوشه‌هایی که زیاد استفاده می‌کنید را سریع باز کنید.
+uv	astral-sh/uv			مدیر بسته و پروژه فوق‌سریع پایتون. نصب بسته‌ها را بسیار سریع می‌کند.
+Ruff	astral-sh/ruff			ابزار بررسی و مرتب‌سازی کد پایتون. بسیار سریع و با تنظیمات ساده.
+Black	psf/black			قالب‌بند رسمی کد پایتون. کد را یکدست و تمیز می‌کند.
+Prettier	prettier/prettier			قالب‌بند کد برای جاوااسکریپت و زبان‌های دیگر. کد را یکدست می‌کند.
+ShellCheck	koalaman/shellcheck			ابزار بررسی اسکریپت‌های شل. خطاها و مشکلات را پیدا می‌کند.
+nvm-windows	coreybutler/nvm-windows			مدیر نسخه Node.js برای ویندوز. چند نسخه نود را نصب و عوض کنید.
+GitHub CLI	cli/cli			ابزار رسمی گیت‌هاب در خط فرمان. مخزن، ایشو و پول‌ریکوئست را مدیریت کنید.
+Yazi	sxyazi/yazi			مدیر فایل سریع ترمینال. با صفحه‌کلید فایل‌ها را مرور و مدیریت کنید.
+act	nektos/act			اجرای گیت‌هاب اکشنز روی رایانه خودتان. گردش‌های کاری را محلی تست کنید.
+x64dbg	x64dbg/x64dbg			دیباگر ویندوز برای مهندسی معکوس. برنامه‌ها را خط به خط بررسی کنید.
+ImHex	WerWolv/ImHex			ویرایشگر هگز برای مهندسی معکوس. نمایش و ویرایش فایل‌های دودویی.
+jadx	skylot/jadx			دیکامپایلر اندروید. فایل APK و DEX را به کد جاوا تبدیل می‌کند.
+HackingTool	Z4nzu/hackingtool			جعبه ابزار امنیت و تست نفوذ. ده‌ها ابزار را یک جا دارد.
+Maigret	soxoj/maigret			پیدا کردن حساب کاربری با نام کاربری. در هزاران سایت جستجو می‌کند.
+Trivy	aquasecurity/trivy			اسکن آسیب‌پذیری و امنیت کد و کانتینر. مشکلات امنیتی را پیدا می‌کند.
+Terraform	hashicorp/terraform			ابزار ساخت و مدیریت زیرساخت. سرورها و سرویس‌ها را با کد بسازید.
+Ansible	ansible/ansible			ابزار خودکارسازی سرورها. نصب و تنظیم سیستم‌ها را خودکار می‌کند.
+code-server	coder/code-server			VS Code در مرورگر. روی سرور اجرا کنید و از هر جا کد بزنید.
+Prometheus	prometheus/prometheus			سامانه پایش و هشدار. متریک‌ها را جمع‌آوری و ذخیره می‌کند.
+Grafana	grafana/grafana			داشبورد و نمودار داده‌ها. متریک‌ها را زیبا نمایش می‌دهد.
+Netdata	netdata/netdata			پایش کامل سرور و شبکه. متریک‌ها و وضعیت سیستم را زنده نشان می‌دهد.
+Caddy	caddyserver/caddy			وب‌سرور سریع با HTTPS خودکار. تنظیم آسان و بدون پیچیدگی.
+Traefik	traefik/traefik			پروکسی و مسیریاب کانتینرها. ترافیک را خودکار مدیریت می‌کند.
+Superset	apache/superset			ابزار مصورسازی و کاوش داده. نمودار و داشبورد از داده بسازید.
+Metabase	metabase/metabase			ابزار ساده هوش تجاری. با چند کلیک از داده‌ها گزارش بسازید.
+Redis	redis/redis			پایگاه داده سریع حافظه‌ای. برای کش و صف پیام استفاده می‌شود.
+DuckDB	duckdb/duckdb			پایگاه داده تحلیلی سریع. تحلیل داده‌های بزرگ را در همان دستگاه انجام دهد.
+MinIO	minio/minio			ذخیره‌ساز اشیای سازگار با S3. فضای ابری خودمیزبان برای فایل‌ها.
+PocketBase	pocketbase/pocketbase			بک‌اند کامل در یک فایل. پایگاه داده، احراز هویت و API آماده را یکجا دارد.
+Meilisearch	meilisearch/meilisearch			موتور جستجوی سریع برای سایت و برنامه. جستجو با تایپ زنده.
+Strapi	strapi/strapi			سیستم مدیریت محتوای متن‌باز. API و محتوا را با رابط ساده مدیریت کنید.
+Ghost	TryGhost/Ghost			پلتفرم وبلاگ و انتشار محتوا. برای نشریه و خبرنامه آنلاین.
+Mastodon	mastodon/mastodon			شبکه اجتماعی خودمیزبان و غیرمتمرکز. جامعه کوچک خودتان را بسازید.
+Rocket.Chat	RocketChat/Rocket.Chat			پیام‌رسان تیمی خودمیزبان. گفتگوی گروهی امن برای سازمان.
+Twenty	twentyhq/twenty			جایگزین متن‌باز Salesforce. مدیریت مشتری و فروش با هوش مصنوعی.
+Appsmith	appsmithorg/appsmith			ساخت پنل مدیریت و ابزار داخلی. اتصال به پایگاه داده و API بدون کدنویسی زیاد.
+Postiz	gitroomhq/postiz-app			زمان‌بندی پست در شبکه‌های اجتماعی. پست‌ها را از یک جا برنامه‌ریزی کنید.
+Paperless-ngx	paperless-ngx/paperless-ngx			مدیریت اسناد کاغذی. اسکن، بایگانی و جستجوی خودکار اسناد.
+PhotoPrism	photoprism/photoprism			مدیریت عکس با هوش مصنوعی. جایگزین Google Photos روی سرور خودتان.
+Memos	usememos/memos			برنامه یادداشت خودمیزبان. یادداشت‌ها را سریع ثبت و دسته‌بندی کنید.
+AppFlowy	AppFlowy-IO/AppFlowy			فضای کاری مشترک با هوش مصنوعی. مدیریت پروژه، ویکی و تیم.
+Joplin	laurent22/joplin			برنامه یادداشت متمرکز بر حریم خصوصی. با همگام‌سازی بین دستگاه‌ها.
+SiYuan	siyuan-note/siyuan			فضای دانش خودمیزبان. یادداشت‌برداری و مدیریت اطلاعات شخصی.
+PostHog	PostHog/posthog			تحلیل رفتار کاربران محصول. آمار استفاده و آزمایش‌ها را مدیریت کنید.
+qBittorrent	qbittorrent/qBittorrent	qBittorrent.qBittorrent		کلاینت تورنت ساده و سبک. بدون تبلیغ با پشتیبانی از فارسی.
+Motrix	agalwood/Motrix			مدیر دانلود کامل با رابط زیبا. دانلود از HTTP، تورنت و لینک‌های مختلف.
+aria2	aria2/aria2			ابزار دانلود سریع خط فرمان. چند اتصال همزمان و دانلود از چند منبع.
+you-get	soimort/you-get			دانلود ویدیو از سایت‌های مختلف. ابزار ساده خط فرمان.
+cobalt	imputnet/cobalt			ذخیره ویدیو و صوت از سایت‌ها. ساده و بدون تبلیغ.
+LX Music	lyswhut/lx-music-desktop			برنامه موسیقی دسکتاپ. پخش و جستجوی آهنگ با رابط ساده.
+Spotube	team-spotube/spotube			برنامه استریم موسیقی متن‌باز. گوش دادن به موسیقی برای دسکتاپ و موبایل.
+LosslessCut	mifi/lossless-cut			برش سریع ویدئو و صدا بدون افت کیفیت. برای حذف بخش‌های اضافه.
+FFmpeg	FFmpeg/FFmpeg			ابزار قدرتمند تبدیل ویدیو و صدا. تقریباً همه فرمت‌ها را پشتیبانی می‌کند.
+draw.io Desktop	jgraph/drawio-desktop			برنامه دسکتاپ نمودارکشی. فلوچارت و دیاگرام را آفلاین بسازید.
+TrafficMonitor	zhongyang219/TrafficMonitor			نمایش سرعت شبکه و مصرف CPU و حافظه. روی نوار وظیفه ویندوز نمایش می‌دهد.
+Files	files-community/Files			مدیر فایل مدرن ویندوز. با زبانه‌ها و ظاهر زیبا.
+Sniffnet	GyulyVGC/sniffnet			پایش ترافیک شبکه. اتصالات شبکه را با نمودار زیبا نشان می‌دهد.
+Win11Debloat	Raphire/Win11Debloat			پاکسازی و تنظیم ویندوز ۱۰ و ۱۱. برنامه‌های اضافه را حذف و ویندوز را سبک کنید.
+WinUtil	ChrisTitusTech/winutil			ابزار نصب برنامه و تنظیم ویندوز. نصب برنامه‌ها، بهینه‌سازی و رفع مشکل.
+Ventoy	ventoy/Ventoy			ابزار ساخت فلش قابل بوت. چند فایل ISO را روی یک فلش کپی کنید.
+Sunshine	SunshineStream/Sunshine			میزبان استریم بازی. بازی‌های رایانه را روی دستگاه دیگر اجرا کنید.
+Tailscale	tailscale/tailscale			شبکه خصوصی امن با WireGuard. دستگاه‌ها را مستقیم به هم وصل کنید.
+frp	fatedier/frp			پروکسی معکوس سریع. سرور محلی پشت NAT را به اینترنت وصل کنید.
+sing-box	SagerNet/sing-box			پلتفرم پروکسی همه‌کاره. مدیریت اتصال امن و عبور از فیلترینگ.
+Xray-core	XTLS/Xray-core			هسته پروکسی قدرتمند. ابزار عبور از فیلترینگ و اتصال امن.
+FlClash	concord-net/FlClash			کلاینت پروکسی چندسکویی. رابط ساده و بدون تبلیغ برای مدیریت پروکسی.
+AList	AlistGo/alist			مدیریت و اشتراک فایل از چند فضای ابری. یک لیست واحد با WebDAV.
+croc	schollz/croc			ارسال امن فایل بین رایانه‌ها. با یک کد ساده بدون سرور.
+uBlock Origin	gorhill/uBlock			مسدودکننده تبلیغات برای مرورگر. سریع، سبک و کم‌مصرف.
+Markdown Here	adam-p/markdown-here			نوشتن ایمیل با Markdown در مرورگر و تاندربرد. متن را زیبا نمایش می‌دهد.
+Mermaid	mermaid-js/mermaid			ساخت نمودار از متن. فلوچارت و نمودار توالی را با نوشتن بسازید.
+Hoppscotch	hoppscotch/hoppscotch			ابزار تست API متن‌باز. جایگزین سبک Postman در وب و دسکتاپ.
+Bruno	usebruno/bruno			محیط تست API سبک و آفلاین. جایگزین Postman با ذخیره در فایل.
+JSON Crack	AykutSarac/jsoncrack.com			مصورسازی داده‌های JSON. ساختار JSON را با نمودار زیبا ببینید.
+IT-Tools	CorentinTh/it-tools			مجموعه ابزار مفید برنامه‌نویسی. تبدیل، رمز و ابزارهای متنی در یک جا.
+GitHub Chinese	maboloshi/github-chinese			افزونه مرورگر برای ترجمه رابط گیت‌هاب به زبان چینی. رابط سایت را ساده‌تر می‌کند.
+Storybook	storybookjs/storybook			کارگاه ساخت و تست کامپوننت‌های رابط کاربری. نمایش و مستندسازی کامپوننت‌ها.
+OpenBB	openbq-org/OpenBB			پلتفرم داده مالی و تحلیل. داده‌های بازار و ابزار تحلیل سرمایه‌گذاری.
+Freqtrade	freqtrade/freqtrade			ربات معاملات ارز دیجیتال. استراتژی خود را آزمایش و خودکار اجرا کنید.
+go-ethereum	ethereum/go-ethereum			کلاینت رسمی اتریوم به زبان Go. کیف پول و نود اتریوم.
+Godot	godotengine/godot			موتور بازی‌سازی دوبعدی و سه‌بعدی. رایگان و متن‌باز با رابط ساده.
+Ladybird	LadybirdBrowser/ladybird			مرورگر وب مستقل. موتور جدید و متن‌باز برای وب.
+Zen Browser	zen-browser/desktop			مرورگر آرام و مدرن بر پایه فایرفاکس. تمرکز بهتر و رابط زیبا.
+Deno	denoland/deno			زمان‌اجرای مدرن جاوااسکریپت و تایپ‌اسکریپت. امن و سریع.
+Bun	oven-sh/bun			زمان‌اجرای فوق‌سریع جاوااسکریپت. اجرا، بسته‌بندی و تست در یک ابزار.
+Node.js	nodejs/node			زمان‌اجرای جاوااسکریپت. ابزار اصلی ساخت برنامه‌های وب.
+Go	golang/go			زبان برنامه‌نویسی گو. ساده، سریع و مناسب سرور.
+Rust	rust-lang/rust			زبان برنامه‌نویسی راست. سریع و امن با مدیریت حافظه.
+PowerShell	PowerShell/PowerShell	Microsoft.PowerShell		پوسته و زبان اسکریپت مایکروسافت. برای ویندوز، مک و لینوکس.
+Typst	typst/typst			سامانه حروف‌چینی سند. جایگزین سریع LaTeX با یادگیری آسان.
+Pandoc	jgm/pandoc			تبدیل فرمت اسناد متنی. بین Markdown، Word، PDF و HTML تبدیل کنید.
+Manim	3b1b/manim			ساخت انیمیشن‌های ریاضی. ویدیوی آموزشی ریاضی را برنامه‌نویسی کنید.
+screenshot-to-code	abi/screenshot-to-code			تبدیل عکس رابط کاربری به کد. عکس را بدهید، کد HTML و React بگیرید.
+Pake	tw93/Pake			تبدیل هر وب‌سایت به برنامه دسکتاپ سبک. با یک دستور.
+NewPipe	TeamNewPipe/NewPipe			فرانت‌اند سبک استریم برای اندروید. بدون نیاز به سرویس‌های گوگل.

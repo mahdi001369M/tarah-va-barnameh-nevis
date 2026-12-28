@@ -43,11 +43,18 @@ var APPS = [];
 function loadOnline(){
   try {
     var xhr = new ActiveXObject("MSXML2.XMLHTTP");
-    xhr.open("GET", "https://raw.githubusercontent.com/mahdi001369M/tarah-va-barnameh-nevis/main/apps.json?t=" + (new Date().getTime()), false);
+    xhr.open("GET", "https://raw.githubusercontent.com/mahdi001369M/tarah-va-barnameh-nevis/main/apps.txt?t=" + (new Date().getTime()), false);
     xhr.send();
     if (xhr.status === 200) {
-      var data = JSON.parse(xhr.responseText);
-      if (data && data.length) { APPS = data; return true; }
+      var lines = xhr.responseText.split("\n");
+      var list = [];
+      for (var i=0;i<lines.length;i++){
+        var ln = lines[i].replace(/\r$/,"");
+        if (!ln) continue;
+        var p = ln.split("\t");
+        if (p.length >= 5) list.push({name:p[0],repo:p[1],winget:p[2],img:p[3],desc:p[4]});
+      }
+      if (list.length) { APPS = list; return true; }
     }
   } catch(e) {}
   return false;
@@ -60,7 +67,7 @@ function render(){
   var shown = 0;
   for (var i=0;i<APPS.length;i++){
     var a = APPS[i];
-    var key = (a.id+" "+a.name+" "+a.desc+" "+a.repo+" "+a.key).toLowerCase();
+    var key = (a.name+" "+a.desc+" "+a.repo).toLowerCase();
     if (q && key.indexOf(q)<0) continue;
     shown++;
     var card = document.createElement("div");

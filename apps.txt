@@ -55,10 +55,10 @@ thefuck	nvbn/thefuck			ابزار خط فرمان که دستور اشتباه �
 Manim	3b1b/manim			ساخت انیمیشن‌های ریاضی. ویدیوی آموزشی ریاضی را برنامه‌نویسی کنید.
 Zed	zed-industries/zed			ویرایشگر کد سریع و مدرن با پشتیبانی چندنفره.
 Bun	oven-sh/bun			زمان‌اجرای فوق‌سریع جاوااسکریپت. اجرا، بسته‌بندی و تست در یک ابزار.
+RAGFlow	infiniflow/ragflow			سامانه بازیابی و پاسخ‌گویی از اسناد. با هوش مصنوعی از فایل‌ها و پایگاه دانش خودتان پاسخ بگیرید.
 Odysseus	odysseus-dev/odysseus			فضای کاری هوش مصنوعی خودمیزبان.
 OpenHands	OpenHands/OpenHands			عامل توسعه نرم‌افزار با هوش مصنوعی. کد بنویسید و اجرا کنید.
 WorldMonitor	koala73/worldmonitor			داشبورد اطلاعاتی جهانی در زمان واقعی با API و سرور MCP.
-RAGFlow	infiniflow/ragflow			سامانه بازیابی و پاسخ‌گویی از اسناد. با هوش مصنوعی از فایل‌ها و پایگاه دانش خودتان پاسخ بگیرید.
 Uptime Kuma	louislam/uptime-kuma			ابزار پایش و مانیتورینگ سرورها و سرویس‌ها با رابط زیبا.
 PaddleOCR	PaddlePaddle/PaddleOCR			ابزار تشخیص متن در تصویر و PDF. تصاویر و اسناد را به متن قابل جستجو تبدیل می‌کند.
 uv	astral-sh/uv			مدیر بسته و پروژه فوق‌سریع پایتون. نصب بسته‌ها را بسیار سریع می‌کند.
@@ -69,8 +69,8 @@ Storybook	storybookjs/storybook			کارگاه ساخت و تست کامپونن
 OpenMontage	OpenMontageInc/OpenMontage			ساخت و ویرایش ویدیو با عامل‌های هوش مصنوعی.
 Mermaid	mermaid-js/mermaid			ساخت نمودار از متن. فلوچارت و نمودار توالی را با نوشتن بسازید.
 career-ops	career-ops-hq/career-ops			عامل جستجوی شغل با هوش مصنوعی.
-NextChat	ChatGPTNextWeb/NextChat			دستیار چت هوش مصنوعی با تنظیم صفر. با GPT و مدل‌های دیگر چت کنید.
 MinerU	opendatalab/MinerU			تبدیل PDF و فایل‌های آفیس به متن و ساختار تمیز. مناسب برای پردازش اسناد با هوش مصنوعی.
+NextChat	ChatGPTNextWeb/NextChat			دستیار چت هوش مصنوعی با تنظیم صفر. با GPT و مدل‌های دیگر چت کنید.
 LobeHub	lobehub/lobehub			فضای کاری عامل‌های هوش مصنوعی. چند دستیار هوشمند را در یک جا مدیریت و استفاده کنید.
 fzf	junegunn/fzf			جستجوی فازی در خط فرمان. فایل‌ها و تاریخچه را سریع پیدا کنید.
 Lazygit	jesseduffield/lazygit			رابط متنی ساده برای گیت. کامیت، شاخه و تغییرات را آسان مدیریت کنید.
@@ -156,12 +156,12 @@ AList	AlistGo/alist			مدیریت و اشتراک فایل از چند فضای
 Paperless-ngx	paperless-ngx/paperless-ngx			مدیریت اسناد کاغذی. اسکن، بایگانی و جستجوی خودکار اسناد.
 Bruno	usebruno/bruno			محیط تست API سبک و آفلاین. جایگزین Postman با ذخیره در فایل.
 LibreChat	LibreChat-AI/LibreChat			پلتفرم چت هوش مصنوعی خودمیزبان. دسترسی یکپارچه به OpenAI، Claude، Gemini و مدل‌های دیگر.
-nvm-windows	coreybutler/nvm-windows			مدیر نسخه Node.js برای ویندوز. چند نسخه نود را نصب و عوض کنید.
 cobalt	imputnet/cobalt			ذخیره ویدیو و صوت از سایت‌ها. ساده و بدون تبلیغ.
-SiYuan	siyuan-note/siyuan			فضای دانش خودمیزبان. یادداشت‌برداری و مدیریت اطلاعات شخصی.
+nvm-windows	coreybutler/nvm-windows			مدیر نسخه Node.js برای ویندوز. چند نسخه نود را نصب و عوض کنید.
 GitHub CLI	cli/cli			ابزار رسمی گیت‌هاب در خط فرمان. مخزن، ایشو و پول‌ریکوئست را مدیریت کنید.
-Text Generation WebUI	oobabooga/textgen			برنامه اجرای مدل‌های زبانی محلی. رابط ساده برای چت و تولید متن با هوش مصنوعی.
+SiYuan	siyuan-note/siyuan			فضای دانش خودمیزبان. یادداشت‌برداری و مدیریت اطلاعات شخصی.
 LosslessCut	mifi/lossless-cut			برش سریع ویدئو و صدا بدون افت کیفیت. برای حذف بخش‌های اضافه.
+Text Generation WebUI	oobabooga/textgen			برنامه اجرای مدل‌های زبانی محلی. رابط ساده برای چت و تولید متن با هوش مصنوعی.
 Files	files-community/Files			مدیر فایل مدرن ویندوز. با زبانه‌ها و ظاهر زیبا.
 TrafficMonitor	zhongyang219/TrafficMonitor			نمایش سرعت شبکه و مصرف CPU و حافظه. روی نوار وظیفه ویندوز نمایش می‌دهد.
 Pandoc	jgm/pandoc			تبدیل فرمت اسناد متنی. بین Markdown، Word، PDF و HTML تبدیل کنید.
@@ -174,24 +174,24 @@ Sunshine	SunshineStream/Sunshine			میزبان استریم بازی. بازی�
 Postiz	gitroomhq/postiz-app			زمان‌بندی پست در شبکه‌های اجتماعی. پست‌ها را از یک جا برنامه‌ریزی کنید.
 JSON Crack	AykutSarac/jsoncrack.com			مصورسازی داده‌های JSON. ساختار JSON را با نمودار زیبا ببینید.
 DuckDB	duckdb/duckdb			پایگاه داده تحلیلی سریع. تحلیل داده‌های بزرگ را در همان دستگاه انجام دهد.
-Yazi	sxyazi/yazi			مدیر فایل سریع ترمینال. با صفحه‌کلید فایل‌ها را مرور و مدیریت کنید.
 Sniffnet	GyulyVGC/sniffnet			پایش ترافیک شبکه. اتصالات شبکه را با نمودار زیبا نشان می‌دهد.
+Yazi	sxyazi/yazi			مدیر فایل سریع ترمینال. با صفحه‌کلید فایل‌ها را مرور و مدیریت کنید.
 Handy	cjpais/Handy			برنامه تبدیل گفتار به نوشتار کاملاً آفلاین. با صحبت کردن، متن را در هر برنامه‌ای تایپ کنید.
 aria2	aria2/aria2			ابزار دانلود سریع خط فرمان. چند اتصال همزمان و دانلود از چند منبع.
 Xray-core	XTLS/Xray-core			هسته پروکسی قدرتمند. ابزار عبور از فیلترینگ و اتصال امن.
 qBittorrent	qbittorrent/qBittorrent	qBittorrent.qBittorrent		کلاینت تورنت ساده و سبک. بدون تبلیغ با پشتیبانی از فارسی.
 GitHub Chinese	maboloshi/github-chinese			افزونه مرورگر برای ترجمه رابط گیت‌هاب به زبان چینی. رابط سایت را ساده‌تر می‌کند.
 Chatbox	chatboxai/chatbox			کلاینت هوش مصنوعی برای دسکتاپ و موبایل. با مدل‌های مختلف چت کنید و پرامپت‌ها را ذخیره کنید.
-Black	psf/black			قالب‌بند رسمی کد پایتون. کد را یکدست و تمیز می‌کند.
 Maigret	soxoj/maigret			پیدا کردن حساب کاربری با نام کاربری. در هزاران سایت جستجو می‌کند.
+Black	psf/black			قالب‌بند رسمی کد پایتون. کد را یکدست و تمیز می‌کند.
 Tailscale	tailscale/tailscale			شبکه خصوصی امن با WireGuard. دستگاه‌ها را مستقیم به هم وصل کنید.
 PostHog	PostHog/posthog			تحلیل رفتار کاربران محصول. آمار استفاده و آزمایش‌ها را مدیریت کنید.
 NewPipe	TeamNewPipe/NewPipe			فرانت‌اند سبک استریم برای اندروید. بدون نیاز به سرویس‌های گوگل.
 IT-Tools	CorentinTh/it-tools			مجموعه ابزار مفید برنامه‌نویسی. تبدیل، رمز و ابزارهای متنی در یک جا.
 Trivy	aquasecurity/trivy			اسکن آسیب‌پذیری و امنیت کد و کانتینر. مشکلات امنیتی را پیدا می‌کند.
 Nushell	nushell/nushell			پوسته خط فرمان جدید با خروجی ساختاریافته. مثل جدول با داده‌ها کار کنید.
-Appsmith	appsmithorg/appsmith			ساخت پنل مدیریت و ابزار داخلی. اتصال به پایگاه داده و API بدون کدنویسی زیاد.
 sing-box	SagerNet/sing-box			پلتفرم پروکسی همه‌کاره. مدیریت اتصال امن و عبور از فیلترینگ.
+Appsmith	appsmithorg/appsmith			ساخت پنل مدیریت و ابزار داخلی. اتصال به پایگاه داده و API بدون کدنویسی زیاد.
 Marker	datalab-to/marker			تبدیل سریع PDF به متن و JSON. مناسب استخراج اطلاعات از کتاب‌ها و اسناد.
 zoxide	ajeetdsouza/zoxide			جایگزین هوشمند cd. پوشه‌هایی که زیاد استفاده می‌کنید را سریع باز کنید.
 croc	schollz/croc			ارسال امن فایل بین رایانه‌ها. با یک کد ساده بدون سرور.

@@ -2,8 +2,8 @@ rea	morluto/rea		01-morluto-rea.jpg	ابزار مهندسی معکوس برای 
 openclaw	openclaw/openclaw		02-openclaw-openclaw.jpg	دستیار هوش مصنوعی همه‌کاره که می‌تواند وظایف مختلف را به صورت خودکار انجام دهد. مناسب برای کارهای روزمره، تحلیل و خودکارسازی.
 hermes-agent	NousResearch/hermes-agent		03-NousResearch-hermes-agent.jpg	عامل هوش مصنوعی برای انجام وظایف پیچیده به صورت مستقل. می‌تواند با ابزارهای مختلف تعامل کند و تصمیم بگیرد.
 opencode	anomalyco/opencode		04-anomalyco-opencode.jpg	عامل کدنویسی متن‌باز که به شما در نوشتن و ویرایش کد کمک می‌کند. از چندین مدل زبانی پشتیبانی می‌کند.
-firecrawl	firecrawl/firecrawl		05-firecrawl-firecrawl.jpg	ابزار اتصال عامل‌های هوش مصنوعی به وب. صفحات وب را استخراج و تبدیل به داده قابل استفاده می‌کند.
 orca	stablyai/orca		08-stablyai-orca.jpg	اجرای همزمان چند ربات هوش مصنوعی در یک محیط. برای آزمایش و مقایسه مدل‌ها مناسب است.
+firecrawl	firecrawl/firecrawl		05-firecrawl-firecrawl.jpg	ابزار اتصال عامل‌های هوش مصنوعی به وب. صفحات وب را استخراج و تبدیل به داده قابل استفاده می‌کند.
 yt-dlp	yt-dlp/yt-dlp	yt-dlp.yt-dlp	06-yt-dlp-yt-dlp.jpg	دانلودکننده قدرتمند ویدیو از یوتیوب و صدها سایت دیگر. از فرمت‌ها و کیفیت‌های مختلف پشتیبانی می‌کند.
 n8n	n8n-io/n8n		07-n8n-io-n8n.jpg	پلتفرم خودکارسازی گردش‌کار با رابط بصری. جریان‌های کاری پیچیده را بدون کدنویسی بسازید.
 markitdown	microsoft/markitdown		10-microsoft-markitdown.jpg	تبدیل فایل‌های مختلف (Word، PDF، تصویر) به فرمت Markdown. برای مستندسازی بسیار مفید است.
@@ -25,10 +25,10 @@ Microsoft PowerToys	microsoft/PowerToys	Microsoft.PowerToys	23-microsoft-PowerTo
 youtube-dl	ytdl-org/youtube-dl		24-ytdl-org-youtube-dl.jpg	دانلود ویدیو و صدا از یوتیوب و صدها سایت دیگر. ابزار خط فرمان قدرتمند.
 llama.cpp	ggml-org/llama.cpp		25-ggml-org-llama.cpp.jpg	اجرای مدل‌های زبانی به صورت محلی با کارایی بالا. پشتیبانی از CPU و GPU.
 Codex	openai/codex		26-openai-codex.jpg	عامل کدنویسی OpenAI. کمک به نوشتن و تکمیل کد در ترمینال.
-Go	golang/go			زبان برنامه‌نویسی گو. ساده، سریع و مناسب سرور.
 RustDesk	rustdesk/rustdesk	RustDesk.RustDesk	28-rustdesk-rustdesk.jpg	نرم‌افزار کنترل از راه دور متن‌باز. جایگزین TeamViewer با حریم خصوصی بیشتر.
-Excalidraw	excalidraw/excalidraw		27-excalidraw-excalidraw.jpg	تخته سفید مجازی برای طراحی نمودار و طرح. ساده و زیبا.
+Go	golang/go			زبان برنامه‌نویسی گو. ساده، سریع و مناسب سرور.
 VoiceStudio	debpalash/VoiceStudio			جایگزین محلی ElevenLabs برای ساخت و شبیه‌سازی صدا با هوش مصنوعی. کاملاً روی رایانه شما اجرا می‌شود.
+Excalidraw	excalidraw/excalidraw		27-excalidraw-excalidraw.jpg	تخته سفید مجازی برای طراحی نمودار و طرح. ساده و زیبا.
 pi	earendil-works/pi		29-earendil-works-pi.jpg	جعبه ابزار عامل برای ساخت و مدیریت عامل‌های هوش مصنوعی. انعطاف‌پذیر و قابل توسعه.
 TradingAgents	TauricResearch/TradingAgents		30-TauricResearch-TradingAgents.jpg	تحلیل مالی و معاملات با هوش مصنوعی. چند عامل همکاری می‌کنند.
 Paperclip	paperclipai/paperclip			اپلیکیشن متن‌باز برای مدیریت عامل‌های هوش مصنوعی در کار.
@@ -51,8 +51,8 @@ Ghidra	NationalSecurityAgency/ghidra			ابزار مهندسی معکوس و ت�
 Deep-Live-Cam	hacksider/Deep-Live-Cam			تعویض چهره در زمان واقعی و ساخت ویدیوی دیپ‌فیک با یک عکس.
 OpenCut	OpenCut-app/OpenCut			جایگزین متن‌باز CapCut برای ویرایش ویدیو.
 Stirling PDF	Stirling-Tools/Stirling-PDF		35-Stirling-Tools-Stirling-PDF.jpg	ابزارهای مختلف برای کار با PDF: ادغام، تقسیم، تبدیل و موارد دیگر.
-thefuck	nvbn/thefuck			ابزار خط فرمان که دستور اشتباه قبلی را اصلاح می‌کند.
 Manim	3b1b/manim			ساخت انیمیشن‌های ریاضی. ویدیوی آموزشی ریاضی را برنامه‌نویسی کنید.
+thefuck	nvbn/thefuck			ابزار خط فرمان که دستور اشتباه قبلی را اصلاح می‌کند.
 Zed	zed-industries/zed			ویرایشگر کد سریع و مدرن با پشتیبانی چندنفره.
 Bun	oven-sh/bun			زمان‌اجرای فوق‌سریع جاوااسکریپت. اجرا، بسته‌بندی و تست در یک ابزار.
 RAGFlow	infiniflow/ragflow			سامانه بازیابی و پاسخ‌گویی از اسناد. با هوش مصنوعی از فایل‌ها و پایگاه دانش خودتان پاسخ بگیرید.
@@ -65,10 +65,10 @@ uv	astral-sh/uv			مدیر بسته و پروژه فوق‌سریع پایتون
 Home Assistant	home-assistant/core			خودکارسازی خانه متن‌باز با حفظ حریم خصوصی. دستگاه‌های خانه را کنترل کنید.
 Bitcoin Core	bitcoin/bitcoin			نرم‌افزار اصلی شبکه بیت‌کوین. کیف پول و نود کامل.
 Syncthing	syncthing/syncthing		33-syncthing-syncthing.jpg	همگام‌سازی فایل بین دستگاه‌ها بدون سرور مرکزی. امن و خودکار.
-Storybook	storybookjs/storybook			کارگاه ساخت و تست کامپوننت‌های رابط کاربری. نمایش و مستندسازی کامپوننت‌ها.
 OpenMontage	OpenMontageInc/OpenMontage			ساخت و ویرایش ویدیو با عامل‌های هوش مصنوعی.
-Mermaid	mermaid-js/mermaid			ساخت نمودار از متن. فلوچارت و نمودار توالی را با نوشتن بسازید.
+Storybook	storybookjs/storybook			کارگاه ساخت و تست کامپوننت‌های رابط کاربری. نمایش و مستندسازی کامپوننت‌ها.
 career-ops	career-ops-hq/career-ops			عامل جستجوی شغل با هوش مصنوعی.
+Mermaid	mermaid-js/mermaid			ساخت نمودار از متن. فلوچارت و نمودار توالی را با نوشتن بسازید.
 MinerU	opendatalab/MinerU			تبدیل PDF و فایل‌های آفیس به متن و ساختار تمیز. مناسب برای پردازش اسناد با هوش مصنوعی.
 NextChat	ChatGPTNextWeb/NextChat			دستیار چت هوش مصنوعی با تنظیم صفر. با GPT و مدل‌های دیگر چت کنید.
 LobeHub	lobehub/lobehub			فضای کاری عامل‌های هوش مصنوعی. چند دستیار هوشمند را در یک جا مدیریت و استفاده کنید.
@@ -93,8 +93,8 @@ Tabby	Eugeny/tabby			ترمینال مدرن برای ویندوز، مک و ل�
 FlClash	concord-net/FlClash			کلاینت پروکسی چندسکویی. رابط ساده و بدون تبلیغ برای مدیریت پروکسی.
 Strapi	strapi/strapi			سیستم مدیریت محتوای متن‌باز. API و محتوا را با رابط ساده مدیریت کنید.
 Vaultwarden	dani-garcia/vaultwarden		34-dani-garcia-vaultwarden.jpg	مدیر گذرواژه سبک و متن‌باز. سازگار با Bitwarden، روی سرور خودتان.
-act	nektos/act			اجرای گیت‌هاب اکشنز روی رایانه خودتان. گردش‌های کاری را محلی تست کنید.
 Ladybird	LadybirdBrowser/ladybird			مرورگر وب مستقل. موتور جدید و متن‌باز برای وب.
+act	nektos/act			اجرای گیت‌هاب اکشنز روی رایانه خودتان. گردش‌های کاری را محلی تست کنید.
 Docling	docling-project/docling			تبدیل اسناد PDF و Word به متن آماده برای هوش مصنوعی. ساختار اسناد را حفظ می‌کند.
 Ansible	ansible/ansible			ابزار خودکارسازی سرورها. نصب و تنظیم سیستم‌ها را خودکار می‌کند.
 ripgrep	BurntSushi/ripgrep			جستجوی فوق‌سریع متن در فایل‌ها. بسیار سریع‌تر از grep معمولی.
@@ -123,8 +123,8 @@ PocketBase	pocketbase/pocketbase			بک‌اند کامل در یک فایل. پ
 MinIO	minio/minio			ذخیره‌ساز اشیای سازگار با S3. فضای ابری خودمیزبان برای فایل‌ها.
 Jellyfin	jellyfin/jellyfin		32-jellyfin-jellyfin.jpg	سرور رسانه متن‌باز. استریم فیلم، سریال و موسیقی در شبکه خانگی.
 Meilisearch	meilisearch/meilisearch			موتور جستجوی سریع برای سایت و برنامه. جستجو با تایپ زنده.
-Real-Time-Voice-Cloning	CorentinJ/Real-Time-Voice-Cloning			شبیه‌سازی صدا در چند ثانیه. با نمونه کوتاه صدا، گفتار جدید بسازید.
 Motrix	agalwood/Motrix			مدیر دانلود کامل با رابط زیبا. دانلود از HTTP، تورنت و لینک‌های مختلف.
+Real-Time-Voice-Cloning	CorentinJ/Real-Time-Voice-Cloning			شبیه‌سازی صدا در چند ثانیه. با نمونه کوتاه صدا، گفتار جدید بسازید.
 Markdown Here	adam-p/markdown-here			نوشتن ایمیل با Markdown در مرورگر و تاندربرد. متن را زیبا نمایش می‌دهد.
 Gitea	go-gitea/gitea		42-go-gitea-gitea.jpg	میزبانی Git سبک و سریع. جایگزین GitHub/GitLab روی سرور خودتان.
 Freqtrade	freqtrade/freqtrade			ربات معاملات ارز دیجیتال. استراتژی خود را آزمایش و خودکار اجرا کنید.
@@ -169,14 +169,14 @@ Jan	janhq/jan			جایگزین آفلاین ChatGPT. مدل‌های زبانی 
 Rocket.Chat	RocketChat/Rocket.Chat			پیام‌رسان تیمی خودمیزبان. گفتگوی گروهی امن برای سازمان.
 Zen Browser	zen-browser/desktop			مرورگر آرام و مدرن بر پایه فایرفاکس. تمرکز بهتر و رابط زیبا.
 Coqui TTS	coqui-ai/TTS			ابزار متن به گفتار متن‌باز. با چند خط کد صدا و گوینده بسازید.
-fd	sharkdp/fd			جایگزین ساده و سریع find. فایل‌ها را با چند حرف پیدا کنید.
 Sunshine	SunshineStream/Sunshine			میزبان استریم بازی. بازی‌های رایانه را روی دستگاه دیگر اجرا کنید.
+fd	sharkdp/fd			جایگزین ساده و سریع find. فایل‌ها را با چند حرف پیدا کنید.
 Postiz	gitroomhq/postiz-app			زمان‌بندی پست در شبکه‌های اجتماعی. پست‌ها را از یک جا برنامه‌ریزی کنید.
 JSON Crack	AykutSarac/jsoncrack.com			مصورسازی داده‌های JSON. ساختار JSON را با نمودار زیبا ببینید.
 DuckDB	duckdb/duckdb			پایگاه داده تحلیلی سریع. تحلیل داده‌های بزرگ را در همان دستگاه انجام دهد.
 Sniffnet	GyulyVGC/sniffnet			پایش ترافیک شبکه. اتصالات شبکه را با نمودار زیبا نشان می‌دهد.
-Yazi	sxyazi/yazi			مدیر فایل سریع ترمینال. با صفحه‌کلید فایل‌ها را مرور و مدیریت کنید.
 Handy	cjpais/Handy			برنامه تبدیل گفتار به نوشتار کاملاً آفلاین. با صحبت کردن، متن را در هر برنامه‌ای تایپ کنید.
+Yazi	sxyazi/yazi			مدیر فایل سریع ترمینال. با صفحه‌کلید فایل‌ها را مرور و مدیریت کنید.
 aria2	aria2/aria2			ابزار دانلود سریع خط فرمان. چند اتصال همزمان و دانلود از چند منبع.
 Xray-core	XTLS/Xray-core			هسته پروکسی قدرتمند. ابزار عبور از فیلترینگ و اتصال امن.
 qBittorrent	qbittorrent/qBittorrent	qBittorrent.qBittorrent		کلاینت تورنت ساده و سبک. بدون تبلیغ با پشتیبانی از فارسی.

@@ -12,8 +12,8 @@ Visual Studio Code	microsoft/vscode	Microsoft.VisualStudioCode	11-microsoft-vsco
 Ollama	ollama/ollama	Ollama.Ollama	12-ollama-ollama.jpg	اجرای مدل‌های زبانی بزرگ به صورت محلی روی رایانه شما. حفظ حریم خصوصی و بدون نیاز به اینترنت.
 AutoGPT	Significant-Gravitas/AutoGPT		13-Significant-Gravitas-AutoGPT.jpg	عامل هوش مصنوعی خودکار که می‌تواند هدف‌ها را به زیروظایف تقسیم و اجرا کند.
 Clash Verge Rev	clash-verge-rev/clash-verge-rev		14-clash-verge-rev-clash-verge-rev.jpg	کلاینت پروکسی با رابط گرافیکی زیبا. برای عبور از فیلترینگ و مدیریت پروکسی.
-Stable Diffusion WebUI	AUTOMATIC1111/stable-diffusion-webui		15-AUTOMATIC1111-stable-diffusion-webui.jpg	ساخت تصویر با هوش مصنوعی به صورت محلی. رابط وب برای مدل‌های Stable Diffusion.
 cc-switch	farion1231/cc-switch		16-farion1231-cc-switch.jpg	مدیریت عامل‌های کدنویسی مختلف در یک مکان. جابجایی سریع بین ابزارها.
+Stable Diffusion WebUI	AUTOMATIC1111/stable-diffusion-webui		15-AUTOMATIC1111-stable-diffusion-webui.jpg	ساخت تصویر با هوش مصنوعی به صورت محلی. رابط وب برای مدل‌های Stable Diffusion.
 Dify	langgenius/dify		17-langgenius-dify.jpg	پلتفرم ساخت عامل و RAG. برنامه‌های هوش مصنوعی را بدون کدنویسی بسازید.
 Open WebUI	open-webui/open-webui		18-open-webui-open-webui.jpg	رابط وب برای مدل‌های زبانی محلی و راه دور. چت زیبا با مدل‌های Ollama و OpenAI.
 Claude Code	anthropics/claude-code		19-anthropics-claude-code.jpg	عامل کدنویسی Claude از Anthropic. کمک به نوشتن، ویرایش و توضیح کد در ترمینال.
@@ -25,9 +25,9 @@ Microsoft PowerToys	microsoft/PowerToys	Microsoft.PowerToys	23-microsoft-PowerTo
 youtube-dl	ytdl-org/youtube-dl		24-ytdl-org-youtube-dl.jpg	دانلود ویدیو و صدا از یوتیوب و صدها سایت دیگر. ابزار خط فرمان قدرتمند.
 llama.cpp	ggml-org/llama.cpp		25-ggml-org-llama.cpp.jpg	اجرای مدل‌های زبانی به صورت محلی با کارایی بالا. پشتیبانی از CPU و GPU.
 Codex	openai/codex		26-openai-codex.jpg	عامل کدنویسی OpenAI. کمک به نوشتن و تکمیل کد در ترمینال.
+VoiceStudio	debpalash/VoiceStudio			جایگزین محلی ElevenLabs برای ساخت و شبیه‌سازی صدا با هوش مصنوعی. کاملاً روی رایانه شما اجرا می‌شود.
 RustDesk	rustdesk/rustdesk	RustDesk.RustDesk	28-rustdesk-rustdesk.jpg	نرم‌افزار کنترل از راه دور متن‌باز. جایگزین TeamViewer با حریم خصوصی بیشتر.
 Go	golang/go			زبان برنامه‌نویسی گو. ساده، سریع و مناسب سرور.
-VoiceStudio	debpalash/VoiceStudio			جایگزین محلی ElevenLabs برای ساخت و شبیه‌سازی صدا با هوش مصنوعی. کاملاً روی رایانه شما اجرا می‌شود.
 Excalidraw	excalidraw/excalidraw		27-excalidraw-excalidraw.jpg	تخته سفید مجازی برای طراحی نمودار و طرح. ساده و زیبا.
 pi	earendil-works/pi		29-earendil-works-pi.jpg	جعبه ابزار عامل برای ساخت و مدیریت عامل‌های هوش مصنوعی. انعطاف‌پذیر و قابل توسعه.
 TradingAgents	TauricResearch/TradingAgents		30-TauricResearch-TradingAgents.jpg	تحلیل مالی و معاملات با هوش مصنوعی. چند عامل همکاری می‌کنند.
@@ -172,28 +172,28 @@ Coqui TTS	coqui-ai/TTS			ابزار متن به گفتار متن‌باز. با
 Sunshine	SunshineStream/Sunshine			میزبان استریم بازی. بازی‌های رایانه را روی دستگاه دیگر اجرا کنید.
 fd	sharkdp/fd			جایگزین ساده و سریع find. فایل‌ها را با چند حرف پیدا کنید.
 Postiz	gitroomhq/postiz-app			زمان‌بندی پست در شبکه‌های اجتماعی. پست‌ها را از یک جا برنامه‌ریزی کنید.
-JSON Crack	AykutSarac/jsoncrack.com			مصورسازی داده‌های JSON. ساختار JSON را با نمودار زیبا ببینید.
 DuckDB	duckdb/duckdb			پایگاه داده تحلیلی سریع. تحلیل داده‌های بزرگ را در همان دستگاه انجام دهد.
+JSON Crack	AykutSarac/jsoncrack.com			مصورسازی داده‌های JSON. ساختار JSON را با نمودار زیبا ببینید.
 Sniffnet	GyulyVGC/sniffnet			پایش ترافیک شبکه. اتصالات شبکه را با نمودار زیبا نشان می‌دهد.
 Handy	cjpais/Handy			برنامه تبدیل گفتار به نوشتار کاملاً آفلاین. با صحبت کردن، متن را در هر برنامه‌ای تایپ کنید.
 Yazi	sxyazi/yazi			مدیر فایل سریع ترمینال. با صفحه‌کلید فایل‌ها را مرور و مدیریت کنید.
 aria2	aria2/aria2			ابزار دانلود سریع خط فرمان. چند اتصال همزمان و دانلود از چند منبع.
 Xray-core	XTLS/Xray-core			هسته پروکسی قدرتمند. ابزار عبور از فیلترینگ و اتصال امن.
-qBittorrent	qbittorrent/qBittorrent	qBittorrent.qBittorrent		کلاینت تورنت ساده و سبک. بدون تبلیغ با پشتیبانی از فارسی.
 GitHub Chinese	maboloshi/github-chinese			افزونه مرورگر برای ترجمه رابط گیت‌هاب به زبان چینی. رابط سایت را ساده‌تر می‌کند.
-Chatbox	chatboxai/chatbox			کلاینت هوش مصنوعی برای دسکتاپ و موبایل. با مدل‌های مختلف چت کنید و پرامپت‌ها را ذخیره کنید.
+qBittorrent	qbittorrent/qBittorrent	qBittorrent.qBittorrent		کلاینت تورنت ساده و سبک. بدون تبلیغ با پشتیبانی از فارسی.
 Maigret	soxoj/maigret			پیدا کردن حساب کاربری با نام کاربری. در هزاران سایت جستجو می‌کند.
+Chatbox	chatboxai/chatbox			کلاینت هوش مصنوعی برای دسکتاپ و موبایل. با مدل‌های مختلف چت کنید و پرامپت‌ها را ذخیره کنید.
 Black	psf/black			قالب‌بند رسمی کد پایتون. کد را یکدست و تمیز می‌کند.
 Tailscale	tailscale/tailscale			شبکه خصوصی امن با WireGuard. دستگاه‌ها را مستقیم به هم وصل کنید.
 PostHog	PostHog/posthog			تحلیل رفتار کاربران محصول. آمار استفاده و آزمایش‌ها را مدیریت کنید.
 NewPipe	TeamNewPipe/NewPipe			فرانت‌اند سبک استریم برای اندروید. بدون نیاز به سرویس‌های گوگل.
 IT-Tools	CorentinTh/it-tools			مجموعه ابزار مفید برنامه‌نویسی. تبدیل، رمز و ابزارهای متنی در یک جا.
 Trivy	aquasecurity/trivy			اسکن آسیب‌پذیری و امنیت کد و کانتینر. مشکلات امنیتی را پیدا می‌کند.
-Nushell	nushell/nushell			پوسته خط فرمان جدید با خروجی ساختاریافته. مثل جدول با داده‌ها کار کنید.
 sing-box	SagerNet/sing-box			پلتفرم پروکسی همه‌کاره. مدیریت اتصال امن و عبور از فیلترینگ.
+Nushell	nushell/nushell			پوسته خط فرمان جدید با خروجی ساختاریافته. مثل جدول با داده‌ها کار کنید.
 Appsmith	appsmithorg/appsmith			ساخت پنل مدیریت و ابزار داخلی. اتصال به پایگاه داده و API بدون کدنویسی زیاد.
-Marker	datalab-to/marker			تبدیل سریع PDF به متن و JSON. مناسب استخراج اطلاعات از کتاب‌ها و اسناد.
 zoxide	ajeetdsouza/zoxide			جایگزین هوشمند cd. پوشه‌هایی که زیاد استفاده می‌کنید را سریع باز کنید.
+Marker	datalab-to/marker			تبدیل سریع PDF به متن و JSON. مناسب استخراج اطلاعات از کتاب‌ها و اسناد.
 croc	schollz/croc			ارسال امن فایل بین رایانه‌ها. با یک کد ساده بدون سرور.
 Umami	umami-software/umami		40-umami-software-umami.jpg	آمار وب سبک و محرمانه. ردیابی بازدید بدون کوکی و بدون Google Analytics.
 ShellCheck	koalaman/shellcheck			ابزار بررسی اسکریپت‌های شل. خطاها و مشکلات را پیدا می‌کند.

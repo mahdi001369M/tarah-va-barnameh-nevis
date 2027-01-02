@@ -51,12 +51,12 @@ Ghidra	NationalSecurityAgency/ghidra			ابزار مهندسی معکوس و ت�
 Deep-Live-Cam	hacksider/Deep-Live-Cam			تعویض چهره در زمان واقعی و ساخت ویدیوی دیپ‌فیک با یک عکس.
 OpenCut	OpenCut-app/OpenCut			جایگزین متن‌باز CapCut برای ویرایش ویدیو.
 Stirling PDF	Stirling-Tools/Stirling-PDF		35-Stirling-Tools-Stirling-PDF.jpg	ابزارهای مختلف برای کار با PDF: ادغام، تقسیم، تبدیل و موارد دیگر.
+Odysseus	odysseus-dev/odysseus			فضای کاری هوش مصنوعی خودمیزبان.
 Manim	3b1b/manim			ساخت انیمیشن‌های ریاضی. ویدیوی آموزشی ریاضی را برنامه‌نویسی کنید.
 thefuck	nvbn/thefuck			ابزار خط فرمان که دستور اشتباه قبلی را اصلاح می‌کند.
 Zed	zed-industries/zed			ویرایشگر کد سریع و مدرن با پشتیبانی چندنفره.
 Bun	oven-sh/bun			زمان‌اجرای فوق‌سریع جاوااسکریپت. اجرا، بسته‌بندی و تست در یک ابزار.
 RAGFlow	infiniflow/ragflow			سامانه بازیابی و پاسخ‌گویی از اسناد. با هوش مصنوعی از فایل‌ها و پایگاه دانش خودتان پاسخ بگیرید.
-Odysseus	odysseus-dev/odysseus			فضای کاری هوش مصنوعی خودمیزبان.
 OpenHands	OpenHands/OpenHands			عامل توسعه نرم‌افزار با هوش مصنوعی. کد بنویسید و اجرا کنید.
 WorldMonitor	koala73/worldmonitor			داشبورد اطلاعاتی جهانی در زمان واقعی با API و سرور MCP.
 Uptime Kuma	louislam/uptime-kuma			ابزار پایش و مانیتورینگ سرورها و سرویس‌ها با رابط زیبا.
@@ -64,10 +64,10 @@ PaddleOCR	PaddlePaddle/PaddleOCR			ابزار تشخیص متن در تصویر 
 uv	astral-sh/uv			مدیر بسته و پروژه فوق‌سریع پایتون. نصب بسته‌ها را بسیار سریع می‌کند.
 Home Assistant	home-assistant/core			خودکارسازی خانه متن‌باز با حفظ حریم خصوصی. دستگاه‌های خانه را کنترل کنید.
 Bitcoin Core	bitcoin/bitcoin			نرم‌افزار اصلی شبکه بیت‌کوین. کیف پول و نود کامل.
-Syncthing	syncthing/syncthing		33-syncthing-syncthing.jpg	همگام‌سازی فایل بین دستگاه‌ها بدون سرور مرکزی. امن و خودکار.
 OpenMontage	OpenMontageInc/OpenMontage			ساخت و ویرایش ویدیو با عامل‌های هوش مصنوعی.
-Storybook	storybookjs/storybook			کارگاه ساخت و تست کامپوننت‌های رابط کاربری. نمایش و مستندسازی کامپوننت‌ها.
+Syncthing	syncthing/syncthing		33-syncthing-syncthing.jpg	همگام‌سازی فایل بین دستگاه‌ها بدون سرور مرکزی. امن و خودکار.
 career-ops	career-ops-hq/career-ops			عامل جستجوی شغل با هوش مصنوعی.
+Storybook	storybookjs/storybook			کارگاه ساخت و تست کامپوننت‌های رابط کاربری. نمایش و مستندسازی کامپوننت‌ها.
 Mermaid	mermaid-js/mermaid			ساخت نمودار از متن. فلوچارت و نمودار توالی را با نوشتن بسازید.
 MinerU	opendatalab/MinerU			تبدیل PDF و فایل‌های آفیس به متن و ساختار تمیز. مناسب برای پردازش اسناد با هوش مصنوعی.
 NextChat	ChatGPTNextWeb/NextChat			دستیار چت هوش مصنوعی با تنظیم صفر. با GPT و مدل‌های دیگر چت کنید.
@@ -85,20 +85,20 @@ Caddy	caddyserver/caddy			وب‌سرور سریع با HTTPS خودکار. تن
 code-server	coder/code-server			VS Code در مرورگر. روی سرور اجرا کنید و از هر جا کد بزنید.
 Grafana	grafana/grafana			داشبورد و نمودار داده‌ها. متریک‌ها را زیبا نمایش می‌دهد.
 Redis	redis/redis			پایگاه داده سریع حافظه‌ای. برای کش و صف پیام استفاده می‌شود.
-GPT4All	nomic-ai/gpt4all			اجرای مدل‌های زبانی روی هر دستگاهی. آفلاین کار می‌کند و حریم خصوصی را حفظ می‌کند.
 OpenBB	openbq-org/OpenBB			پلتفرم داده مالی و تحلیل. داده‌های بازار و ابزار تحلیل سرمایه‌گذاری.
+GPT4All	nomic-ai/gpt4all			اجرای مدل‌های زبانی روی هر دستگاهی. آفلاین کار می‌کند و حریم خصوصی را حفظ می‌کند.
 LlamaFactory	hiyouga/LlamaFactory			تنظیم و آموزش بیش از ۱۰۰ مدل زبانی. آموزش مدل‌ها را ساده و یکپارچه می‌کند.
 Superset	apache/superset			ابزار مصورسازی و کاوش داده. نمودار و داشبورد از داده بسازید.
 Tabby	Eugeny/tabby			ترمینال مدرن برای ویندوز، مک و لینوکس. با زبانه‌ها، ظاهر زیبا و اتصال راه دور.
 FlClash	concord-net/FlClash			کلاینت پروکسی چندسکویی. رابط ساده و بدون تبلیغ برای مدیریت پروکسی.
-Strapi	strapi/strapi			سیستم مدیریت محتوای متن‌باز. API و محتوا را با رابط ساده مدیریت کنید.
-Vaultwarden	dani-garcia/vaultwarden		34-dani-garcia-vaultwarden.jpg	مدیر گذرواژه سبک و متن‌باز. سازگار با Bitwarden، روی سرور خودتان.
 Ladybird	LadybirdBrowser/ladybird			مرورگر وب مستقل. موتور جدید و متن‌باز برای وب.
+Vaultwarden	dani-garcia/vaultwarden		34-dani-garcia-vaultwarden.jpg	مدیر گذرواژه سبک و متن‌باز. سازگار با Bitwarden، روی سرور خودتان.
+Strapi	strapi/strapi			سیستم مدیریت محتوای متن‌باز. API و محتوا را با رابط ساده مدیریت کنید.
 act	nektos/act			اجرای گیت‌هاب اکشنز روی رایانه خودتان. گردش‌های کاری را محلی تست کنید.
 Docling	docling-project/docling			تبدیل اسناد PDF و Word به متن آماده برای هوش مصنوعی. ساختار اسناد را حفظ می‌کند.
 Ansible	ansible/ansible			ابزار خودکارسازی سرورها. نصب و تنظیم سیستم‌ها را خودکار می‌کند.
-ripgrep	BurntSushi/ripgrep			جستجوی فوق‌سریع متن در فایل‌ها. بسیار سریع‌تر از grep معمولی.
 FFmpeg	FFmpeg/FFmpeg			ابزار قدرتمند تبدیل ویدیو و صدا. تقریباً همه فرمت‌ها را پشتیبانی می‌کند.
+ripgrep	BurntSushi/ripgrep			جستجوی فوق‌سریع متن در فایل‌ها. بسیار سریع‌تر از grep معمولی.
 uBlock Origin	gorhill/uBlock			مسدودکننده تبلیغات برای مرورگر. سریع، سبک و کم‌مصرف.
 AnythingLLM	Mintplex-Labs/anything-llm			فضای کاری هوش مصنوعی محلی. با اسناد خودتان گفتگو کنید و اطلاعات خصوصی را نگه دارید.
 WinUtil	ChrisTitusTech/winutil			ابزار نصب برنامه و تنظیم ویندوز. نصب برنامه‌ها، بهینه‌سازی و رفع مشکل.
@@ -174,22 +174,22 @@ fd	sharkdp/fd			جایگزین ساده و سریع find. فایل‌ها را �
 Postiz	gitroomhq/postiz-app			زمان‌بندی پست در شبکه‌های اجتماعی. پست‌ها را از یک جا برنامه‌ریزی کنید.
 DuckDB	duckdb/duckdb			پایگاه داده تحلیلی سریع. تحلیل داده‌های بزرگ را در همان دستگاه انجام دهد.
 JSON Crack	AykutSarac/jsoncrack.com			مصورسازی داده‌های JSON. ساختار JSON را با نمودار زیبا ببینید.
-Sniffnet	GyulyVGC/sniffnet			پایش ترافیک شبکه. اتصالات شبکه را با نمودار زیبا نشان می‌دهد.
 Handy	cjpais/Handy			برنامه تبدیل گفتار به نوشتار کاملاً آفلاین. با صحبت کردن، متن را در هر برنامه‌ای تایپ کنید.
+Sniffnet	GyulyVGC/sniffnet			پایش ترافیک شبکه. اتصالات شبکه را با نمودار زیبا نشان می‌دهد.
 Yazi	sxyazi/yazi			مدیر فایل سریع ترمینال. با صفحه‌کلید فایل‌ها را مرور و مدیریت کنید.
+Maigret	soxoj/maigret			پیدا کردن حساب کاربری با نام کاربری. در هزاران سایت جستجو می‌کند.
 aria2	aria2/aria2			ابزار دانلود سریع خط فرمان. چند اتصال همزمان و دانلود از چند منبع.
 Xray-core	XTLS/Xray-core			هسته پروکسی قدرتمند. ابزار عبور از فیلترینگ و اتصال امن.
 GitHub Chinese	maboloshi/github-chinese			افزونه مرورگر برای ترجمه رابط گیت‌هاب به زبان چینی. رابط سایت را ساده‌تر می‌کند.
 qBittorrent	qbittorrent/qBittorrent	qBittorrent.qBittorrent		کلاینت تورنت ساده و سبک. بدون تبلیغ با پشتیبانی از فارسی.
-Maigret	soxoj/maigret			پیدا کردن حساب کاربری با نام کاربری. در هزاران سایت جستجو می‌کند.
 Chatbox	chatboxai/chatbox			کلاینت هوش مصنوعی برای دسکتاپ و موبایل. با مدل‌های مختلف چت کنید و پرامپت‌ها را ذخیره کنید.
 Black	psf/black			قالب‌بند رسمی کد پایتون. کد را یکدست و تمیز می‌کند.
 Tailscale	tailscale/tailscale			شبکه خصوصی امن با WireGuard. دستگاه‌ها را مستقیم به هم وصل کنید.
 PostHog	PostHog/posthog			تحلیل رفتار کاربران محصول. آمار استفاده و آزمایش‌ها را مدیریت کنید.
 NewPipe	TeamNewPipe/NewPipe			فرانت‌اند سبک استریم برای اندروید. بدون نیاز به سرویس‌های گوگل.
 IT-Tools	CorentinTh/it-tools			مجموعه ابزار مفید برنامه‌نویسی. تبدیل، رمز و ابزارهای متنی در یک جا.
-Trivy	aquasecurity/trivy			اسکن آسیب‌پذیری و امنیت کد و کانتینر. مشکلات امنیتی را پیدا می‌کند.
 sing-box	SagerNet/sing-box			پلتفرم پروکسی همه‌کاره. مدیریت اتصال امن و عبور از فیلترینگ.
+Trivy	aquasecurity/trivy			اسکن آسیب‌پذیری و امنیت کد و کانتینر. مشکلات امنیتی را پیدا می‌کند.
 Nushell	nushell/nushell			پوسته خط فرمان جدید با خروجی ساختاریافته. مثل جدول با داده‌ها کار کنید.
 Appsmith	appsmithorg/appsmith			ساخت پنل مدیریت و ابزار داخلی. اتصال به پایگاه داده و API بدون کدنویسی زیاد.
 zoxide	ajeetdsouza/zoxide			جایگزین هوشمند cd. پوشه‌هایی که زیاد استفاده می‌کنید را سریع باز کنید.
